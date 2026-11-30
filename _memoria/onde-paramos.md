@@ -17,7 +17,7 @@
 agendar"). IDs em `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-12.md`. Novembro saiu inteiro, sem falha nova.
 **30/nov: frase do dia de dezembro também AGENDADA nas 4 redes** (Instagram, YouTube e TikTok 9h, X 10h): 31 frases dele
 (PDF "Dezembro empreendedor"), foto nova dele (camiseta branca, andando na rua), legendas minhas aprovadas ("pode
-agendar"). IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`. **Carrossel das 18h: 1 a 13/12 AGENDADO em 30/nov** (13 carrosséis no tema do reel do dia, `saidas/CARROSSEIS/dezembro-1-a-13/`).
+agendar"). IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`. **Janeiro:** pedir a ele foto e frases novas (Provérbios e frase do dia) até o fim de dezembro, pra 1/1 não abrir buraco. **Carrossel das 18h: 1 a 13/12 AGENDADO em 30/nov** (13 carrosséis no tema do reel do dia, `saidas/CARROSSEIS/dezembro-1-a-13/`).
 **🔴 Buraco a partir de 14/12: carrossel (18h) e reel (12h) no Instagram**; vídeos das outras redes a partir de 23/12.
 
 (26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite, sem perda; registro em
@@ -45,7 +45,7 @@ na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Reg
 |---|---|---|
 | **Assessoria AME** (desde 8/nov; a imersão de 14 e 15/nov foi **cancelada**) | ficha de interesse em assessoria-ame.vercel.app; os 16 reels sem a imersão saíram nas três redes (o último no TikTok em 24/11); lives toda quarta no @stanleybittar | ele trocar o link da bio; rever pra assessoria os contratos do Choque de Ordem e da Escala Blindada; advogado conferir as regras CFM/CFO; logo original |
 | **Fila do Instagram** | novembro saiu inteiro (Provérbios, frase do dia e carrossel até 30/11; os carrosséis de 17 a 30/11 com a marca d'água da Business Advisor Consult); reels das 12h agendados até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) | Provérbios e frase do dia de dezembro agendados (30/nov); carrosséis de 1 a 13/12 agendados (30/nov); **buraco a partir de 14/12:** carrossel e reel das 12h |
-| **YouTube, TikTok, X e LinkedIn** (grade de 16/11) | 5 por dia no YouTube, TikTok e X; 1 por dia útil no LinkedIn; tudo até **30/11** (ver `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`) | vídeos de dezembro agendados em 17/nov até 21/12 (YouTube e X até 22/12, TikTok até 23/12, LinkedIn até 31/12; ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`); faltam Provérbios e frase de dezembro e os vídeos de 23/12 em diante |
+| **YouTube, TikTok, X e LinkedIn** (grade de 16/11) | 5 por dia no YouTube, TikTok e X; 1 por dia útil no LinkedIn; tudo até **30/11** (ver `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`) | vídeos de dezembro agendados em 17/nov até 21/12 (YouTube e X até 22/12, TikTok até 23/12, LinkedIn até 31/12; ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`); Provérbios e frase do dia de dezembro agendados em 30/nov (até 31/12, nas 3 redes); faltam os vídeos de 23/12 em diante |
 | **Caixinhas do Instagram** (reforma por atividade; gestão e dinheiro) | 2 prontas em `saidas/POSTS-AVULSOS/`, 12 perguntas e respostas cada, com texto de chamada e título da figurinha; roteiro interativo em https://claude.ai/artifact/EkQXdnEcyZDr1PGaLtCam6 (31/out) | ele publicar, uma caixinha por dia, e responder as perguntas reais usando o roteiro |
 | **Café com Advisor** (série de Reels, chegou em 19/nov) | pasta própria em `saidas/REELS/cafe-com-advisor/` com os 2 documentos dele (o projeto da 1ª temporada e a estratégia completa) e o resumo no `LEIA.md`: marca de conteúdo permanente pra posicionar ele como advisor e gerar contratos de advisory; 7 episódios de ~30 s, um negócio por dia (hamburgueria, pizzaria, oficina, mercearia, sorveteria, serviços elétricos, construção), com roteiros, abertura, fecho e frase de essência prontos; depois, 2ª temporada (clínicas, academias, restaurantes, lojas, imobiliárias, transportadoras, tecnologia) e o quadro "Me entrega seu negócio por 30 minutos" com empresário real | decidir com ele se cada roteiro ganha um caso dele e um ângulo tributário; cortar os roteiros pra caber em 30 s; o visual (os documentos pedem preto e dourado, que bate com a regra da direção de arte); gravar os 7 em lote; data na grade |
 | **Reels "O Preço do Amanhã"** | roteiro pronto (`saidas/REELS/reels-preco-do-amanha-2026-10-30/`) | ele gravar; a frase final é sugestão minha |
@@ -110,15 +110,15 @@ alimentando aos poucos — ver a seção logo abaixo.
 assinada está na Downloads. Em `juridico/exito/` (só no notebook, fora do GitHub: decisão dele em 27/out) estão o estatuto e as duas cartas (a de afastamento temporário, art. 23, não
 foi usada). ⚠ Se a saída se confirmar, o Reestruturando com Êxito (proposta a uma diretoria do Instituto) cai junto.
 
-**Carrosséis: fila fechada até 30/11, 1 por dia às 18h** (4 a 14/11 entraram em 30/out; 17 a 30/11 em 12/nov) (eram 20h; ele mudou em 21/out para o carrossel fechar o dia). Próximo: **1/12** (o do marketplace, que não saiu em 11/11, foi pra 15/11; o de serviços saiu de 12/11 pra 16/11 pra trocar a CBS antiga de 9,24% pelos 11,3% do TCU). **A série dos 5 Gs está completa:** saíram 22, 25 e 26/10, a 4 Tributária em 1/11 e a 5 Fornecedores em 2/11
+**Carrosséis: fila fechada até 13/12, 1 por dia às 18h** (4 a 14/11 entraram em 30/out; 17 a 30/11 em 12/nov; 1 a 13/12 em 30/nov) (eram 20h; ele mudou em 21/out para o carrossel fechar o dia). Próximo: **14/12** (o do marketplace, que não saiu em 11/11, foi pra 15/11; o de serviços saiu de 12/11 pra 16/11 pra trocar a CBS antiga de 9,24% pelos 11,3% do TCU). **A série dos 5 Gs está completa:** saíram 22, 25 e 26/10, a 4 Tributária em 1/11 e a 5 Fornecedores em 2/11
 (conferido na Zernio). Segurados: o Representante Comercial (prazo de setembro);
 o Forjado (anuncia imersão: confirmar); o Rede de Mastermind (critica grupo pago; com ele diretor do Instituto Êxito,
 **decisão dele**). Lista em `saidas/CARROSSEIS/_PLANO-DA-FILA.md`.
 (A regra dos 7 cards foi pedida e **revogada por ele em 16/out**; o número de slides volta a depender da peça, de 5 a 10.)
 
 **Instagram: 4 posts por dia desde 19/out (5h Provérbios, 9h frase, 12h reel novo, 18h carrossel; o carrossel era às 20h até 21/out), todos os dias:
-a frase do dia passou a sair também no fim de semana (pedido dele, 18/out).** Frase agendada até 30/11
-(as de 8 a 29/11 entraram em 2/nov, com a foto nova de terno); falta dezembro. YouTube: 3 reels por dia (10h, 16h, 19h, desde 3/11), coberto até 22/12, mais Provérbios (5h) e frase do dia (9h) em Shorts até 30/11. Tudo em `cronograma-de-postagens.md`.
+a frase do dia passou a sair também no fim de semana (pedido dele, 18/out).** Frase agendada até 31/12
+(as de 8 a 29/11 entraram em 2/nov, com a foto nova de terno; dezembro em 30/nov, frases e foto novas dele). YouTube: 3 reels por dia (10h, 16h, 19h, desde 3/11), coberto até 22/12, mais Provérbios (5h) e frase do dia (9h) em Shorts até 31/12. Tudo em `cronograma-de-postagens.md`.
 
 ⚠ **Ler a seção 0 antes de subir qualquer peça.** Em onze carrosséis a
 conferência pegou **sete tipos de erro**, e nenhum deles aparece numa olhada
@@ -220,7 +220,7 @@ Public Sans. Sem azul e dourado.
 
 ## 0. ★ A fila de conteúdo — o trabalho em curso
 
-### ⏳ Os carrosséis: 1 por dia às 18h, fila fechada até 30/11
+### ⏳ Os carrosséis: 1 por dia às 18h, fila fechada até 13/12
 
 ⚠ **31/out: saúde NÃO tem os 30% de profissão regulamentada** (a lista final do art. 127 tem 18 profissões, nenhuma da
 saúde). Os carrosséis de 6, 8 e 10/11 foram corrigidos na Zernio. O dos médicos que saiu em 23/10 tem "ou os 60% de
@@ -319,7 +319,7 @@ pra movimentar o canal. O TikTok ficou como estava.
 | **12h** | um reel novo (lotes de 17/out) | ✅ até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) |
 | **18h** | carrossel (era 20h até 21/out; fecha o dia) | ✅ 1 a 13/12 agendados (30/nov, no tema do reel do dia); 🔴 falta de 14/12 em diante |
 
-**YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele), coberto até 22/12** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13 a 30/11** (`saidas/CARDS/youtube-shorts-novembro/`). Os 8 reels antigos que eram só do
+**YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele), coberto até 22/12** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13/11 a 31/12** (novembro em `saidas/CARDS/youtube-shorts-novembro/`; dezembro em `saidas/CARDS/shorts-proverbios-dezembro/` e `saidas/CARDS/shorts-frase-do-dia-dezembro/`). Os 8 reels antigos que eram só do
 Instagram estão como rascunho na Zernio. Detalhe e IDs em `_memoria/cronograma-de-postagens.md`.
 
 ★ **Para mover post agendado, usar `posts_update`** (a ferramenta curta do
