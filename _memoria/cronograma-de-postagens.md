@@ -34,10 +34,10 @@ e no YouTube *"5 reels por dia, pois quero movimentar o canal"*, com *"os reels 
 |---|---|---|
 | Carrossel das 18h | **1/12** | os 14 de 17 a 30/11 foram feitos e agendados em 12/nov, no tema do reel das 12h de cada dia (`saidas/CARROSSEIS/novembro-17-a-30/`); dezembro sem nenhum |
 | Provérbios das 5h | **1/1/2027** | dezembro agendado em 30/nov nas 4 redes (`saidas/CARDS/cards-frases-proverbios-31/agendados-2026-12.md`); janeiro precisa de foto e frases novas |
-| Frase do dia das 9h | **1/12** | frases de dezembro; novembro fechado em 2/nov, com a foto de terno desde 8/11 |
+| Frase do dia das 9h | **1/1/2027** | dezembro agendado em 30/nov nas 4 redes (`saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`); janeiro precisa de foto e frases |
 | Reel das 12h no Instagram | **14/12** | os 8 novos vão de 4 a 11/12, o 58 e o 60 em 12 e 13/12; depois precisa de vídeo |
 | YouTube, TikTok e X (vídeos) | **23/12** (TikTok 24/12) | 3 por dia em cada; os 61 cortes reestruturados de dezembro cobrem de 2 a 22/12 (`saidas/REELS/dezembro-2026-cortes-reestruturados/`) |
-| Frase do dia no YouTube, TikTok e X | **1/12** | os mesmos de dezembro do Instagram, em Shorts (Provérbios de dezembro já agendado: YouTube 5h, TikTok 6h, X 7h) |
+| Provérbios e frase no YouTube, TikTok e X | **1/1/2027** | dezembro agendado em 30/nov (Provérbios: YouTube 5h, TikTok 6h, X 7h; frase: YouTube e TikTok 9h, X 10h) |
 
 ## Post a post (lido da fila da Zernio em 08/nov, 22h)
 

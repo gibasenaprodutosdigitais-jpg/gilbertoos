@@ -73,3 +73,38 @@ pro **30/11**, porque em 31/10 ela repetiria a ideia do Provérbios do mesmo dia
 ## ⏭ Próximo pedido
 
 **Novembro fechado (2/nov).** Próximas: as frases de dezembro, e decidir se a foto de terno continua.
+
+
+## Dezembro de 2026 (frases dele, agendadas em 30/nov)
+
+- 01/12: Dezembro começou! Não espere janeiro para mudar sua história. O empreendedor começa hoje aquilo que muitos deixam para amanhã.
+- 02/12: Seu emprego pode pagar suas contas, mas seu espírito empreendedor pode construir o futuro que você sempre sonhou.
+- 03/12: Quem passa o dia reclamando das oportunidades dificilmente encontra tempo para criar uma.
+- 04/12: Não precisa começar grande. Precisa começar com coragem, planejamento e disposição para aprender.
+- 05/12: Enquanto você tem medo de perder, alguém está aprendendo a ganhar. O empreendedor transforma medo em preparação.
+- 06/12: A sua ideia não vai pagar suas contas enquanto permanecer apenas na sua cabeça. Tire-a do papel!
+- 07/12: Não tenha vergonha de começar pequeno. Vergonha é abandonar seu potencial porque alguém não acreditou em você.
+- 08/12: O mercado não precisa de mais pessoas esperando oportunidades. Precisa de pessoas dispostas a resolver problemas.
+- 09/12: Empreender é trocar a segurança da acomodação pela construção consciente de novas possibilidades.
+- 10/12: Não espere ter dinheiro sobrando para começar a empreender. Comece estudando, planejando e descobrindo como transformar conhecimento em renda.
+- 11/12: Seu maior concorrente não é outra empresa. É a versão de você que desiste antes de tentar.
+- 12/12: Quem aprende a vender soluções nunca fica limitado a vender apenas produtos.
+- 13/12: Não procure uma vida sem dificuldades. Construa uma mentalidade capaz de encontrar soluções diante delas.
+- 14/12: O empreendedor não pergunta somente quanto custa começar. Pergunta quanto custa continuar parado.
+- 15/12: Sua experiência pode ser o produto que alguém está procurando. Valorize o que você sabe e transforme conhecimento em oportunidade.
+- 16/12: Empreender não é trabalhar menos. É trabalhar com inteligência para construir algo que também possa crescer sem depender exclusivamente de você.
+- 17/12: Não confunda movimento com progresso. Estar ocupado todos os dias não significa estar construindo um negócio lucrativo.
+- 18/12: Quem não aprende a administrar dinheiro pode faturar milhões e continuar vivendo de dificuldades financeiras.
+- 19/12: A primeira venda prova que alguém acredita na sua solução. A próxima missão é fazer esse cliente querer voltar.
+- 20/12: Não espere reconhecimento para começar. Construa resultados tão consistentes que sua história passe a falar por você.
+- 21/12: O empreendedor de verdade não vende apenas o que tem. Ele identifica o que as pessoas precisam.
+- 22/12: A internet colocou uma vitrine nas mãos de milhões de pessoas. A pergunta é: o que você está fazendo com essa oportunidade?
+- 23/12: Não passe mais um ano admirando a conquista dos outros sem começar a construir a sua.
+- 24/12: O melhor presente que você pode dar ao seu futuro é a decisão de não desistir dos seus sonhos.
+- 25/12: Natal também é sobre nascimento. Que hoje nasça em você a coragem de tirar seus projetos do papel e construir novas oportunidades.
+- 26/12: Não leve para o próximo ano as mesmas desculpas que impediram você de empreender neste ano.
+- 27/12: O empreendedorismo não exige que você saiba tudo. Exige que tenha humildade para aprender e coragem para executar.
+- 28/12: Seu futuro financeiro não deve depender apenas de esperar uma promoção. Aprenda a criar oportunidades de geração de renda.
+- 29/12: Grandes empresas também começaram com decisões pequenas. Nunca subestime o poder de uma primeira atitude.
+- 30/12: Não faça apenas uma lista de desejos para o próximo ano. Faça um plano de negócios, estabeleça metas e comece a executar.
+- 31/12: Que o próximo ano não seja apenas mais um capítulo da sua história, mas o início da sua transformação: menos desculpas, mais atitude, mais conhecimento e coragem para empreender!
