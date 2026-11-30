@@ -7,6 +7,7 @@ conferir aqui.
 |---|---|---|
 | **out/2026** | `Boa para Proverbios .jpeg` (hoje `assets/usada-2026-10.jpg`) | preto e branco, camisa preta, óculos, mãos sob o queixo, olhar de lado |
 | **nov/2026** | `fotos-recebidas/2026-10-28-pb-olhando-pra-cima-gola-alta.jpg` (hoje `assets/foto-01.jpg`) | preto e branco, gola alta e paletó, olhando pra cima e pra direita, sorriso leve. Escolhida por ele e **agendada de 1 a 30/11** em 28/out; vai **sem espelhar** (espelhada, o rosto escurece embaixo do texto) |
+| **dez/2026** | `fotos-recebidas/2026-11-30-cadeira-de-diretor-terno-azul-holofote.jpeg` (recortada em `assets/foto-01.jpg`; novembro virou `assets/usada-2026-11.jpg`) | terno azul-marinho e gola alta, sentado numa cadeira de diretor, mão na cabeça, holofote de cima, fundo escuro. Mandada por ele em 30/nov (arquivo "Proverbios. mes dezembro"), 768 px; recortada da cabeça aos pés da cadeira, rosto à direita. **Agendada de 1 a 31/12** |
 
 ## Fotos recebidas, ainda não usadas
 

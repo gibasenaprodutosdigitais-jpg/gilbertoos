@@ -12,12 +12,12 @@
 
 ## O primeiro ato da próxima sessão
 
-**🔴 30/nov: a partir de 1/12 a grade tem buraco.** Novembro saiu inteiro (conferido em 30/nov: Provérbios e frase do
-dia de 30/11 publicados no Instagram, YouTube, TikTok e X; sem falha nova, só a antiga do Vivaldi, decidida). O que
-acabou em 30/11: no Instagram, **Provérbios (5h), frase do dia (9h) e carrossel (18h)**; no YouTube, TikTok e X,
-**Provérbios e frase do dia**. Continuam agendados: reel das 12h no Instagram até 13/12 e os vídeos das outras redes
-até 22/12. **Ele vai mandar fotos novas e frases novas de dezembro** (palavra dele, 30/nov): assim que chegarem,
-montar e agendar Provérbios e frase em todas as redes. Os carrosséis de dezembro ainda não têm nenhum pronto.
+**30/nov: Provérbios de dezembro AGENDADO, de 1 a 31/12, nas 4 redes** (Instagram e YouTube 5h, TikTok 6h, X 7h):
+31 frases novas dele, foto nova dele (terno azul, cadeira de diretor), legendas minhas aprovadas por ele ("ok pode
+agendar"). IDs em `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-12.md`. Novembro saiu inteiro, sem falha nova.
+**🔴 Ainda com buraco desde 1/12:** frase do dia (9h) em todas as redes, e o carrossel das 18h no Instagram. A foto da
+frase do dia de dezembro já chegou (camiseta branca e jeans, andando na rua: `~/Pictures/.../fotos watss/Frase do dia
+mes Dezembro.jpeg`); falta saber se as frases do dia vêm dele ou se eu escrevo pra ele aprovar. Carrossel: nenhum pronto.
 
 (26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite, sem perda; registro em
 `cronograma-de-postagens.md`.)
@@ -43,7 +43,7 @@ na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Reg
 | Frente | Onde está | O que falta |
 |---|---|---|
 | **Assessoria AME** (desde 8/nov; a imersão de 14 e 15/nov foi **cancelada**) | ficha de interesse em assessoria-ame.vercel.app; os 16 reels sem a imersão saíram nas três redes (o último no TikTok em 24/11); lives toda quarta no @stanleybittar | ele trocar o link da bio; rever pra assessoria os contratos do Choque de Ordem e da Escala Blindada; advogado conferir as regras CFM/CFO; logo original |
-| **Fila do Instagram** | novembro saiu inteiro (Provérbios, frase do dia e carrossel até 30/11; os carrosséis de 17 a 30/11 com a marca d'água da Business Advisor Consult); reels das 12h agendados até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) | **buraco desde 1/12:** Provérbios, frase do dia e carrossel de dezembro; fotos e frases novas vêm dele (30/nov); reel das 12h a partir de 14/12 |
+| **Fila do Instagram** | novembro saiu inteiro (Provérbios, frase do dia e carrossel até 30/11; os carrosséis de 17 a 30/11 com a marca d'água da Business Advisor Consult); reels das 12h agendados até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) | Provérbios de dezembro agendado (30/nov); **buraco desde 1/12:** frase do dia e carrossel; reel das 12h a partir de 14/12 |
 | **YouTube, TikTok, X e LinkedIn** (grade de 16/11) | 5 por dia no YouTube, TikTok e X; 1 por dia útil no LinkedIn; tudo até **30/11** (ver `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`) | vídeos de dezembro agendados em 17/nov até 21/12 (YouTube e X até 22/12, TikTok até 23/12, LinkedIn até 31/12; ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`); faltam Provérbios e frase de dezembro e os vídeos de 23/12 em diante |
 | **Caixinhas do Instagram** (reforma por atividade; gestão e dinheiro) | 2 prontas em `saidas/POSTS-AVULSOS/`, 12 perguntas e respostas cada, com texto de chamada e título da figurinha; roteiro interativo em https://claude.ai/artifact/EkQXdnEcyZDr1PGaLtCam6 (31/out) | ele publicar, uma caixinha por dia, e responder as perguntas reais usando o roteiro |
 | **Café com Advisor** (série de Reels, chegou em 19/nov) | pasta própria em `saidas/REELS/cafe-com-advisor/` com os 2 documentos dele (o projeto da 1ª temporada e a estratégia completa) e o resumo no `LEIA.md`: marca de conteúdo permanente pra posicionar ele como advisor e gerar contratos de advisory; 7 episódios de ~30 s, um negócio por dia (hamburgueria, pizzaria, oficina, mercearia, sorveteria, serviços elétricos, construção), com roteiros, abertura, fecho e frase de essência prontos; depois, 2ª temporada (clínicas, academias, restaurantes, lojas, imobiliárias, transportadoras, tecnologia) e o quadro "Me entrega seu negócio por 30 minutos" com empresário real | decidir com ele se cada roteiro ganha um caso dele e um ângulo tributário; cortar os roteiros pra caber em 30 s; o visual (os documentos pedem preto e dourado, que bate com a regra da direção de arte); gravar os 7 em lote; data na grade |
@@ -313,7 +313,7 @@ pra movimentar o canal. O TikTok ficou como estava.
 
 | Hora (Brasília) | O quê | Situação |
 |---|---|---|
-| **5h** | Provérbios | ✅ novembro saiu inteiro; 🔴 **dezembro vazio** desde 1/12, fotos e frases novas vêm dele |
+| **5h** | Provérbios | ✅ dezembro agendado de 1 a 31/12 (30/nov), frases e foto novas dele |
 | **9h** | frase do dia (**todo dia**, desde 18/out) | ✅ novembro saiu inteiro; 🔴 **dezembro vazio** desde 1/12 |
 | **12h** | um reel novo (lotes de 17/out) | ✅ até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) |
 | **18h** | carrossel (era 20h até 21/out; fecha o dia) | ✅ novembro saiu inteiro; 🔴 **dezembro vazio** desde 1/12, nenhum carrossel pronto |
@@ -333,8 +333,8 @@ Saem **todo dia às 5h**.
 o dia N é o capítulo N de Provérbios), a foto de gola alta e as 31 legendas novas, aprovadas por ele. IDs em
 `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-11.md`. O conjunto de outubro ficou em `frases-2026-10.json`
 e `legendas-2026-10.json`. A foto de outubro e a de novembro já não podem voltar.
-- **Pra dezembro:** ele vai mandar fotos novas e **frases novas** (palavra dele, 26 e 30/nov; não usar a do leão nem a
-  do xadrez). Não repetir o conjunto de novembro. Dezembro está sem Provérbios desde 1/12 até elas chegarem.
+- **Dezembro agendado em 30/nov** nas 4 redes, com 31 frases novas dele (cada uma "inspirada em" um versículo) e a
+  foto nova (`fotos-usadas.md`). IDs em `agendados-2026-12.md`. **Janeiro:** pedir foto e frases novas até o fim de dezembro.
 
 ### Onde cada coisa pode ir
 
