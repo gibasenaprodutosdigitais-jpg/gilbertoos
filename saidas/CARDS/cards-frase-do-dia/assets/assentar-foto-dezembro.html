@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8">
+<style>
+  /* Assenta a foto de dezembro/2026 (camiseta branca e jeans, andando na rua) na tela 4:5 do card:
+     a figura na metade de baixo, com folga escura em cima pra frase, que em dezembro é mais longa.
+     A original tem 754 px de largura, então as laterais e o topo somem num degradê pro escuro. */
+  *{margin:0;padding:0}
+  body{width:1080px;height:1350px;overflow:hidden;background:#141110;position:relative}
+  img{position:absolute;width:880px;left:100px;top:560px;
+      -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%),
+                         linear-gradient(180deg,transparent 0%,#000 14%,#000 100%);
+      -webkit-mask-composite:source-in;mask-composite:intersect}
+</style>
+<img src="foto-dezembro-original.jpg">

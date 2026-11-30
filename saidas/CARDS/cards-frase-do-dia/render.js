@@ -8,7 +8,7 @@ const fs=require('fs'), path=require('path'), {chromium}=require('playwright');
   const browser=await chromium.launch();
   const page=await browser.newPage({viewport:{width:1160,height:1430}});
   for(const f of frases){
-    const cls = f.frase.length>72 ? 'longa' : '';
+    const n=f.frase.length; const cls = n>150 ? 'enorme' : n>110 ? 'muito-longa' : n>72 ? 'longa' : '';
     const html=base.replace('<div id="palco"></div>',`
       <div class="card">
         <div class="foto" style="background-image:url('${f.foto||'assets/foto.jpg'}')"></div>
