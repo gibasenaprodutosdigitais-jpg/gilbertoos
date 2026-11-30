@@ -296,3 +296,155 @@ imersão fica em `sb/AME/`** (pasta pedida por ele em 26/out).
 12 a 30/11 voltaram nos horários originais. Os 6 de 11/11 não saíram na hora: o reel de teste AME 5 publicou por
 volta das 21h; o carrossel do marketplace foi pra 15/11 18h; os outros 4 (YouTube 16h e 19h, TikTok 18h, reel de teste
 AME 6) ficaram **em rascunho na Zernio**, sem data, porque os mesmos vídeos já se repetem em outros dias da fila.
+
+
+## Blocos de outubro que saíram do estado em 30/nov/2026
+
+Tirados do `onde-paramos.md` sem mudar uma palavra, porque as frentes fecharam.
+
+⏸ **O carrossel do IPI (19/10 às 15h) foi tirado da fila em 16/out.** Eu tinha
+reescrito o texto como se a mudança "já foi editada" e "já está publicada", e
+a pesquisa só achou previsão, nada confirmado. O post da Zernio foi apagado.
+A pasta tem um `_SEGURADO.md` com o motivo. **O horário foi preenchido com o
+carrossel do imobiliário** (Zernio `6ad2aba3f8010887b20b1b9c`, 7 lâminas, capa
+corrigida para "mais de 3"). Nenhum número do IPI vai ao ar sem fonte.
+
+**Os reels do fim do IPI já saíram no TikTok e no YouTube.** No Instagram não
+estão mais na grade (o 20/10 às 12h ficou com o reel do Simples).
+
+---
+
+### A fila real, lida em 28/out e conferida em 30/out
+
+**Em 30/out bate com o cronograma: 49 posts agendados, nenhuma falha nova.** No mesmo dia entraram **26 Shorts no YouTube**
+(30/10 a 4/11) e **11 carrosséis** (4 a 14/11), além dos que já estavam. Em 28/out eram **60 posts agendados só no Instagram** (Provérbios até 30/11, frase do dia até 7/11 e em 30/11, carrosséis até 3/11),
+**8 rascunhos** e **1 falha**, o Vivaldi, que ele decidiu não republicar. **Os reels de três redes também estão na
+fila, mas aparecem como "publicando"**, porque o YouTube já soltou a parte dele (o de 3/11, `6ad305bae4a46782f0b469e9`,
+está assim). `_memoria/cronograma-de-postagens.md` tem o calendário post a post. Instagram com reels até 3/12; **YouTube
+até 4/11 às 13h** (26 cortes das gravações do carro, agendados em 30/out); TikTok até 9/11.
+
+---
+
+### ★ As 4 gravações longas: triadas em 14/out/2026
+
+**58 minutos de fala**, em `entrada-videos/longos/`, com origem verificada
+(eu abri os quadros: é ele em close, com o áudio batendo com a boca).
+Transcrição em `entrada-videos/longos/edit/takes_packed.md`. Relatório
+completo em `saidas/_CONTROLE/_triagem-gravacoes-longas-2026-10-14.md`.
+
+**Rendeu cerca de 40 cortes.** Para comparar: a varredura dos 213 arquivos da
+Downloads rendeu zero.
+
+**O achado estrutural: a série dos 7 pecados.** Em `IMG_3480`, gravado no
+escritório, ele enumera sete mudanças da reforma, uma por uma, sem citar
+data. Isso é série pronta, e vale até 2027.
+
+**11 peças cortadas e liberadas** em
+`saidas/REELS/reels-gravacoes-longas-2026-10-14/`: a âncora, os 7 pecados e 3
+bônus. Textos dos três canais em `textos.json`.
+
+✅ **AGENDADAS em 15/out**, de 22 a 29/out. A grade está em
+`saidas/_CONTROLE/_serie-7-pecados-agendada.md`. A série sai **uma por dia às
+12:00** e os bônus às 20:00 nos três primeiros dias.
+
+⚡ **Cada peça é UM post com as 3 redes juntas**, não três posts. O
+`customContent` por entrada de `platforms[]` substitui o `content` do topo,
+então Instagram, TikTok e YouTube levam legenda própria na mesma chamada.
+Isso cortou 33 chamadas para 11. O YouTube leva o título em
+`platformSpecificData.title`.
+
+**Reel com trecho errado se conserta no corte, sem regravar:** o `remendar.py` remonta o reel a partir de vários
+trechos da mesma gravação (assim foram salvos os pecados 4, 5 e 7 em 15/out).
+
+---
+
+### ★ Acervo de reels antigos: triado em 14/out/2026
+
+**198 reels no Drive, 23 já postados, 175 inéditos.** Ele escolheu revisar só
+o recorte de **2026: 50 vídeos**. O resultado está em
+`saidas/_CONTROLE/_triagem-reels-antigos-2026-10-14.md`.
+
+| | |
+|---|---|
+| Aprovados, cortados, com texto | **7** |
+| Esperando confirmação dele | 1 |
+| Declinados | 42 |
+
+**14/out, decisões dele nesta rodada:** o 08 (reflexão de domingo) **saiu**,
+porque abre com "bom domingo a todos" e prende a peça a um dia. E **1, 5 e 6
+foram tratados de imagem e som** a pedido dele.
+
+**A descoberta que importa mais que os 8:** a maior parte do que ele produziu
+em 2026 é **react a material de terceiro** (16 de 50) — Wolf of Wall Street,
+Silvio Santos, Elon Musk, Tony Robbins, Tom e Jerry. Não dá pra republicar:
+risco de direito autoral, o valor era do clipe e não dele, e contraria o
+anti-genérico do posicionamento. Mais 13 eram card ou flyer sem áudio.
+
+Os 8 aprovados estão em `saidas/REELS/reels-antigos-amostra-2026-10-14/aprovados/`,
+**fora do git** (regra de vídeo da seção 6). Textos dos três canais em
+`aprovados/textos.json`. Vão direto daqui pra Zernio.
+
+**Tratamento dos 7 (14/out):** vinham em VP9 com taxa baixíssima (o 01
+em 702 kbps a 1080x1920) e áudio de 50 kbps. Imagem: remoção de ruído de
+compressão, deband, nitidez adaptativa (`cas`) e leve ganho de contraste. O 05
+era 576x1024 e subiu pra 1080. Som: `highpass`, `afftdn`, `deesser`,
+compressão leve e `loudnorm` em dois passos. Resultado: vídeo de 2.600 a 5.000
+kbps, áudio de 192 kbps, ruído de fundo 7 a 10 dB mais baixo nos dois que
+precisavam, e **−14,0 LUFS exatos nos sete**.
+
+⚠ **Armadilha do `delogo`:** no 04 ele ficou ligado no vídeo inteiro e comeu a
+última linha de dois cards anteriores. Agora usa `enable='gte(t,15.85)'`.
+**Filtro que apaga região sempre precisa de janela de tempo.**
+
+⚠ **Como conferir que uma limpeza de áudio não comeu a fala:** transcreva de
+novo o arquivo tratado e compare com a transcrição do bruto. No 05 a
+semelhança caiu pra 87%, e ao olhar o texto a queda era **melhora**: o Whisper
+passou a acertar um trecho que errava antes. Medição sozinha não diz isso.
+
+**Cortes feitos:** tirei o convite de evento vencido de 4 deles, e no do IPI
+apaguei por filtro o botão "inscrição no link da bio" que estava queimado no
+quadro. Todos padronizados em 1080x1920, áudio em -14 LUFS, taxa limitada a
+4 Mbps porque a internet dele sobe a ~1 Mbps.
+
+**Ainda não agendei nenhum.** A recomendação é encaixá-los um por semana
+entre os carrosséis, a partir de 21/out, pra não competirem com a fila atual.
+
+---
+
+### ★ Análise de cadência — feita em 18/out/2026; ele decidiu 4 posts por dia
+
+**Resultado (Instagram, Zernio, lido em 18/out às 18h; posts de 18/10 fora da média, ainda acumulando):**
+
+| Média por post | Alcance | Curtidas | Compartilhamentos |
+|---|---|---|---|
+| Música clássica, 10 a 12/10 (18 reels) | 3.287 | 298 | 86 |
+| Gestão, reels, 13 a 17/10 (13) | 593 | 11 | 0 |
+| Gestão, cards e carrosséis, 13 a 17/10 (16) | 1.301 | 12 | 2 |
+
+- **Mais post não somou alcance:** o alcance do dia ficou parado em 6 a 7 mil com 6, 7 ou 8 posts. Diluiu o mesmo bolo.
+- **Seguidores desacelerando:** +562 e +504 por dia em 11 e 12/10 (música), depois +212, +110, +69, +85 e +50.
+- **Única melhora:** compartilhamentos por dia subiram de 1 (13 e 14/10) para 12 a 21 (16 a 18/10).
+- **Minha leitura, entregue a ele:** o problema não é o horário, é a audiência de 105 mil ter vindo pela música e
+  ainda não responder ao conteúdo de gestão. Recomendei cortar de 7 para 2 ou 3 posts por dia.
+- **Ele respondeu: os 105 mil vieram só da música clássica.** E decidiu **4 posts por dia no Instagram** e **5 reels por
+  dia no YouTube** (aplicado em 18/out; ver a seção da grade). **Medir de novo em 25/out** (feita só em 30/out, resultado logo abaixo)**:** a pergunta é se 4 por dia
+  sobe o alcance e o compartilhamento por post.
+
+### Medição de 30/out: o que os 4 posts por dia fizeram (Instagram, Zernio)
+
+| Média | 13 a 17/out (6 a 8 por dia) | 19 a 25/out (4 por dia) |
+|---|---|---|
+| Alcance por post | 1.213 | **1.375** (+13%) |
+| Compartilhamentos por post | 1,2 | **3,7** (3 vezes mais) |
+| Alcance somado por dia | 7,3 mil | 5,7 mil (−22%) |
+
+- **De 25 a 28/out o compartilhamento caiu pra menos de 1 por post**; 29/out voltou a 5 ou 6 nos três posts do dia. Os
+  posts de 26 a 30/out ainda estavam acumulando quando medi.
+- **Seguidores: +968 de 13 a 25/out (105.455 → 106.423), e −249 de 26 a 30/out (→ 106.174).** É a primeira queda desde que
+  a medição começou. **Motivo provável, na palavra dele (30/out): a mudança no perfil por volta de 26/out** (foto, nome,
+  bio, link e destaques; ele confirmou a lista: *"sim estas mudancas foram feitas"*). Em 6/nov, ver se a perda parou.
+- **Por tipo, 19 a 28/out:** frase do dia 1.494 de alcance e 3,2 compartilhamentos; Provérbios 1.426 e 3,3; carrossel
+  1.331 e 2,7; **reel 879 e 1,9, o mais fraco**. Os reels que mais compartilharam são história ou opinião forte dele
+  ("Eu errei no contrato", "Acabou o jeitinho", "Quebrar o negócio", "Faturamento é ego"); os de técnica pura (Simples,
+  academia no híbrido, dobrar a equipe) ficaram em 1.
+- **Sugestão minha:** manter os 4 por dia e medir de novo em **6/nov**, de olho na perda de seguidores.

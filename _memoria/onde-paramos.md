@@ -1,6 +1,6 @@
 # Onde paramos
 
-> Estado das frentes abertas. **Atualizado em 26/nov/2026.**
+> Estado das frentes abertas. **Atualizado em 30/nov/2026.**
 >
 > Este arquivo existe para a conversa nova começar sabendo o que já foi
 > decidido, sem o Gilberto repetir nada. **Ler no início de toda sessão**, e
@@ -12,10 +12,15 @@
 
 ## O primeiro ato da próxima sessão
 
-**26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite.** Conferido às 18h50: os posts
-de 26/11 saíram (frase do dia das 9h e carrossel das 18h), as 5 redes estão conectadas, sem falha nova (só a antiga do
-Vivaldi, decidida) e a fila de dezembro continua lá (agendado até 22/12). Ele não postou nada à mão, então não há
-duplicado no Instagram.
+**🔴 30/nov: a partir de 1/12 a grade tem buraco.** Novembro saiu inteiro (conferido em 30/nov: Provérbios e frase do
+dia de 30/11 publicados no Instagram, YouTube, TikTok e X; sem falha nova, só a antiga do Vivaldi, decidida). O que
+acabou em 30/11: no Instagram, **Provérbios (5h), frase do dia (9h) e carrossel (18h)**; no YouTube, TikTok e X,
+**Provérbios e frase do dia**. Continuam agendados: reel das 12h no Instagram até 13/12 e os vídeos das outras redes
+até 22/12. **Ele vai mandar fotos novas e frases novas de dezembro** (palavra dele, 30/nov): assim que chegarem,
+montar e agendar Provérbios e frase em todas as redes. Os carrosséis de dezembro ainda não têm nenhum pronto.
+
+(26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite, sem perda; registro em
+`cronograma-de-postagens.md`.)
 
 **A fila em 16/nov (noite): grade nova, decisão dele.** YouTube e TikTok com **5 por dia**, X (`@gilbertosenaofc`) com
 **5 por dia**, LinkedIn com **1 por dia útil** (ele pediu 5; aceitou 1 pela minha recomendação). Tudo coberto **até
@@ -38,7 +43,7 @@ na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Reg
 | Frente | Onde está | O que falta |
 |---|---|---|
 | **Assessoria AME** (desde 8/nov; a imersão de 14 e 15/nov foi **cancelada**) | ficha de interesse em assessoria-ame.vercel.app; os 16 reels sem a imersão saíram nas três redes (o último no TikTok em 24/11); lives toda quarta no @stanleybittar | ele trocar o link da bio; rever pra assessoria os contratos do Choque de Ordem e da Escala Blindada; advogado conferir as regras CFM/CFO; logo original |
-| **Fila do Instagram** | Provérbios até 30/11, frase do dia até 30/11 (foto nova de terno desde 8/11), carrossel até 30/11, reels das 12h até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) | carrosséis de 17 a 30/11 agendados em 12/nov (no tema do reel do dia), com a marca d'água da Business Advisor Consult desde 12/nov; dezembro: carrossel, foto do Provérbios e frases |
+| **Fila do Instagram** | novembro saiu inteiro (Provérbios, frase do dia e carrossel até 30/11; os carrosséis de 17 a 30/11 com a marca d'água da Business Advisor Consult); reels das 12h agendados até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) | **buraco desde 1/12:** Provérbios, frase do dia e carrossel de dezembro; fotos e frases novas vêm dele (30/nov); reel das 12h a partir de 14/12 |
 | **YouTube, TikTok, X e LinkedIn** (grade de 16/11) | 5 por dia no YouTube, TikTok e X; 1 por dia útil no LinkedIn; tudo até **30/11** (ver `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`) | vídeos de dezembro agendados em 17/nov até 21/12 (YouTube e X até 22/12, TikTok até 23/12, LinkedIn até 31/12; ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`); faltam Provérbios e frase de dezembro e os vídeos de 23/12 em diante |
 | **Caixinhas do Instagram** (reforma por atividade; gestão e dinheiro) | 2 prontas em `saidas/POSTS-AVULSOS/`, 12 perguntas e respostas cada, com texto de chamada e título da figurinha; roteiro interativo em https://claude.ai/artifact/EkQXdnEcyZDr1PGaLtCam6 (31/out) | ele publicar, uma caixinha por dia, e responder as perguntas reais usando o roteiro |
 | **Café com Advisor** (série de Reels, chegou em 19/nov) | pasta própria em `saidas/REELS/cafe-com-advisor/` com os 2 documentos dele (o projeto da 1ª temporada e a estratégia completa) e o resumo no `LEIA.md`: marca de conteúdo permanente pra posicionar ele como advisor e gerar contratos de advisory; 7 episódios de ~30 s, um negócio por dia (hamburgueria, pizzaria, oficina, mercearia, sorveteria, serviços elétricos, construção), com roteiros, abertura, fecho e frase de essência prontos; depois, 2ª temporada (clínicas, academias, restaurantes, lojas, imobiliárias, transportadoras, tecnologia) e o quadro "Me entrega seu negócio por 30 minutos" com empresário real | decidir com ele se cada roteiro ganha um caso dele e um ângulo tributário; cortar os roteiros pra caber em 30 s; o visual (os documentos pedem preto e dourado, que bate com a regra da direção de arte); gravar os 7 em lote; data na grade |
@@ -235,15 +240,7 @@ de saúde.**
    `scheduled_for` em **UTC** (15h BRT = 18:00Z, 20h BRT = 23:00Z).
    ⚠ Os nomes são **snake_case**; `mediaItems` e `scheduledFor` são recusados
 
-⏸ **O carrossel do IPI (19/10 às 15h) foi tirado da fila em 16/out.** Eu tinha
-reescrito o texto como se a mudança "já foi editada" e "já está publicada", e
-a pesquisa só achou previsão, nada confirmado. O post da Zernio foi apagado.
-A pasta tem um `_SEGURADO.md` com o motivo. **O horário foi preenchido com o
-carrossel do imobiliário** (Zernio `6ad2aba3f8010887b20b1b9c`, 7 lâminas, capa
-corrigida para "mais de 3"). Nenhum número do IPI vai ao ar sem fonte.
-
-**Os reels do fim do IPI já saíram no TikTok e no YouTube.** No Instagram não
-estão mais na grade (o 20/10 às 12h ficou com o reel do Simples).
+(Registro antigo sobre o carrossel do IPI tirado da fila em 16/out e os reels do fim do IPI: em `_memoria/historico-das-frentes.md`.)
 
 ⚠ **Lição: legenda escrita por mim carrega afirmação que ele não fez.** Conferir
 a legenda contra a **fala** (transcrição em `entrada-videos/longos/edit/`), e
@@ -316,10 +313,10 @@ pra movimentar o canal. O TikTok ficou como estava.
 
 | Hora (Brasília) | O quê | Situação |
 |---|---|---|
-| **5h** | Provérbios | ✅ até **30/11** (novembro agendado em 28/out) |
-| **9h** | frase do dia (**todo dia**, desde 18/out) | ✅ até 30/11 (foto de terno desde 8/11); falta dezembro |
+| **5h** | Provérbios | ✅ novembro saiu inteiro; 🔴 **dezembro vazio** desde 1/12, fotos e frases novas vêm dele |
+| **9h** | frase do dia (**todo dia**, desde 18/out) | ✅ novembro saiu inteiro; 🔴 **dezembro vazio** desde 1/12 |
 | **12h** | um reel novo (lotes de 17/out) | ✅ até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) |
-| **18h** | carrossel (era 20h até 21/out; fecha o dia) | ✅ até 30/11 (17 a 30 no tema do reel do dia, com a marca d'água da Business Advisor); falta dezembro |
+| **18h** | carrossel (era 20h até 21/out; fecha o dia) | ✅ novembro saiu inteiro; 🔴 **dezembro vazio** desde 1/12, nenhum carrossel pronto |
 
 **YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele), coberto até 22/12** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13 a 30/11** (`saidas/CARDS/youtube-shorts-novembro/`). Os 8 reels antigos que eram só do
 Instagram estão como rascunho na Zernio. Detalhe e IDs em `_memoria/cronograma-de-postagens.md`.
@@ -336,8 +333,8 @@ Saem **todo dia às 5h**.
 o dia N é o capítulo N de Provérbios), a foto de gola alta e as 31 legendas novas, aprovadas por ele. IDs em
 `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-11.md`. O conjunto de outubro ficou em `frases-2026-10.json`
 e `legendas-2026-10.json`. A foto de outubro e a de novembro já não podem voltar.
-- **Pra dezembro:** ele vai mandar uma foto nova (palavra dele, 26/nov; não usar a do leão nem a do xadrez). Falta
-  perguntar se ele manda frases novas ou se repete o conjunto de novembro.
+- **Pra dezembro:** ele vai mandar fotos novas e **frases novas** (palavra dele, 26 e 30/nov; não usar a do leão nem a
+  do xadrez). Não repetir o conjunto de novembro. Dezembro está sem Provérbios desde 1/12 até elas chegarem.
 
 ### Onde cada coisa pode ir
 
@@ -357,14 +354,7 @@ de imagem** sem reclamar. Ele perguntou e essa é a resposta.
 
 (Registro antigo sobre o carrossel dos 5 sinais publicado com "2.000+" (15/out) e a varredura que veio depois: em `_memoria/historico-das-frentes.md`.)
 
-### A fila real, lida em 28/out e conferida em 30/out
-
-**Em 30/out bate com o cronograma: 49 posts agendados, nenhuma falha nova.** No mesmo dia entraram **26 Shorts no YouTube**
-(30/10 a 4/11) e **11 carrosséis** (4 a 14/11), além dos que já estavam. Em 28/out eram **60 posts agendados só no Instagram** (Provérbios até 30/11, frase do dia até 7/11 e em 30/11, carrosséis até 3/11),
-**8 rascunhos** e **1 falha**, o Vivaldi, que ele decidiu não republicar. **Os reels de três redes também estão na
-fila, mas aparecem como "publicando"**, porque o YouTube já soltou a parte dele (o de 3/11, `6ad305bae4a46782f0b469e9`,
-está assim). `_memoria/cronograma-de-postagens.md` tem o calendário post a post. Instagram com reels até 3/12; **YouTube
-até 4/11 às 13h** (26 cortes das gravações do carro, agendados em 30/out); TikTok até 9/11.
+(Registro antigo da fila lida em 28/out e conferida em 30/out: em `_memoria/historico-das-frentes.md`.)
 
 ---
 
@@ -565,36 +555,7 @@ Conferir publicação com `posts_list` status `published`; falha com
 O manual completo da Zernio (IDs, fluxo, limites, armadilhas) está na memória
 do Claude, não no repositório, porque envolve credencial e conta.
 
-### ★ As 4 gravações longas: triadas em 14/out/2026
-
-**58 minutos de fala**, em `entrada-videos/longos/`, com origem verificada
-(eu abri os quadros: é ele em close, com o áudio batendo com a boca).
-Transcrição em `entrada-videos/longos/edit/takes_packed.md`. Relatório
-completo em `saidas/_CONTROLE/_triagem-gravacoes-longas-2026-10-14.md`.
-
-**Rendeu cerca de 40 cortes.** Para comparar: a varredura dos 213 arquivos da
-Downloads rendeu zero.
-
-**O achado estrutural: a série dos 7 pecados.** Em `IMG_3480`, gravado no
-escritório, ele enumera sete mudanças da reforma, uma por uma, sem citar
-data. Isso é série pronta, e vale até 2027.
-
-**11 peças cortadas e liberadas** em
-`saidas/REELS/reels-gravacoes-longas-2026-10-14/`: a âncora, os 7 pecados e 3
-bônus. Textos dos três canais em `textos.json`.
-
-✅ **AGENDADAS em 15/out**, de 22 a 29/out. A grade está em
-`saidas/_CONTROLE/_serie-7-pecados-agendada.md`. A série sai **uma por dia às
-12:00** e os bônus às 20:00 nos três primeiros dias.
-
-⚡ **Cada peça é UM post com as 3 redes juntas**, não três posts. O
-`customContent` por entrada de `platforms[]` substitui o `content` do topo,
-então Instagram, TikTok e YouTube levam legenda própria na mesma chamada.
-Isso cortou 33 chamadas para 11. O YouTube leva o título em
-`platformSpecificData.title`.
-
-**Reel com trecho errado se conserta no corte, sem regravar:** o `remendar.py` remonta o reel a partir de vários
-trechos da mesma gravação (assim foram salvos os pecados 4, 5 e 7 em 15/out).
+(Registro antigo da triagem das 4 gravações longas (14/out) e da série dos 7 pecados, agendada e publicada de 22 a 29/out: em `_memoria/historico-das-frentes.md`. Transcrição em `entrada-videos/longos/edit/takes_packed.md`; o `remendar.py` remonta reel a partir de vários trechos da mesma gravação.)
 
 ### 🔴 O erro que eu quase cometi no pecado 5
 
@@ -618,56 +579,7 @@ O registro completo está em
 
 **Site no rodapé: `gruposena.com.br`**, decidido por ele em 14/out. `gilbertosena.com.br` não existe.
 
-### ★ Acervo de reels antigos: triado em 14/out/2026
-
-**198 reels no Drive, 23 já postados, 175 inéditos.** Ele escolheu revisar só
-o recorte de **2026: 50 vídeos**. O resultado está em
-`saidas/_CONTROLE/_triagem-reels-antigos-2026-10-14.md`.
-
-| | |
-|---|---|
-| Aprovados, cortados, com texto | **7** |
-| Esperando confirmação dele | 1 |
-| Declinados | 42 |
-
-**14/out, decisões dele nesta rodada:** o 08 (reflexão de domingo) **saiu**,
-porque abre com "bom domingo a todos" e prende a peça a um dia. E **1, 5 e 6
-foram tratados de imagem e som** a pedido dele.
-
-**A descoberta que importa mais que os 8:** a maior parte do que ele produziu
-em 2026 é **react a material de terceiro** (16 de 50) — Wolf of Wall Street,
-Silvio Santos, Elon Musk, Tony Robbins, Tom e Jerry. Não dá pra republicar:
-risco de direito autoral, o valor era do clipe e não dele, e contraria o
-anti-genérico do posicionamento. Mais 13 eram card ou flyer sem áudio.
-
-Os 8 aprovados estão em `saidas/REELS/reels-antigos-amostra-2026-10-14/aprovados/`,
-**fora do git** (regra de vídeo da seção 6). Textos dos três canais em
-`aprovados/textos.json`. Vão direto daqui pra Zernio.
-
-**Tratamento dos 7 (14/out):** vinham em VP9 com taxa baixíssima (o 01
-em 702 kbps a 1080x1920) e áudio de 50 kbps. Imagem: remoção de ruído de
-compressão, deband, nitidez adaptativa (`cas`) e leve ganho de contraste. O 05
-era 576x1024 e subiu pra 1080. Som: `highpass`, `afftdn`, `deesser`,
-compressão leve e `loudnorm` em dois passos. Resultado: vídeo de 2.600 a 5.000
-kbps, áudio de 192 kbps, ruído de fundo 7 a 10 dB mais baixo nos dois que
-precisavam, e **−14,0 LUFS exatos nos sete**.
-
-⚠ **Armadilha do `delogo`:** no 04 ele ficou ligado no vídeo inteiro e comeu a
-última linha de dois cards anteriores. Agora usa `enable='gte(t,15.85)'`.
-**Filtro que apaga região sempre precisa de janela de tempo.**
-
-⚠ **Como conferir que uma limpeza de áudio não comeu a fala:** transcreva de
-novo o arquivo tratado e compare com a transcrição do bruto. No 05 a
-semelhança caiu pra 87%, e ao olhar o texto a queda era **melhora**: o Whisper
-passou a acertar um trecho que errava antes. Medição sozinha não diz isso.
-
-**Cortes feitos:** tirei o convite de evento vencido de 4 deles, e no do IPI
-apaguei por filtro o botão "inscrição no link da bio" que estava queimado no
-quadro. Todos padronizados em 1080x1920, áudio em -14 LUFS, taxa limitada a
-4 Mbps porque a internet dele sobe a ~1 Mbps.
-
-**Ainda não agendei nenhum.** A recomendação é encaixá-los um por semana
-entre os carrosséis, a partir de 21/out, pra não competirem com a fila atual.
+(Registro antigo da triagem do acervo de reels antigos (14/out): 7 aprovados, tratados e cortados em `saidas/REELS/reels-antigos-amostra-2026-10-14/aprovados/`, fora do git. Detalhes do tratamento em `_memoria/historico-das-frentes.md`. ⚠ Não está registrado se esses 7 chegaram a ser agendados.)
 
 ### 2 roteiros separados pra ele regravar
 
@@ -739,50 +651,21 @@ cabe antes de mandar qualquer coisa para o YouTube.**
 
 ---
 
-### ★ Análise de cadência — feita em 18/out/2026; ele decidiu 4 posts por dia
+### Cadência: onde está a medição
 
-**Resultado (Instagram, Zernio, lido em 18/out às 18h; posts de 18/10 fora da média, ainda acumulando):**
+**Última medição: 30/out.** Com 4 posts por dia, o compartilhamento por post subiu 3 vezes e o alcance por post 13%;
+os seguidores caíram 249 de 26 a 30/out, depois da mudança no perfil. Os números e a análise de 18/out estão em
+`_memoria/historico-das-frentes.md`.
 
-| Média por post | Alcance | Curtidas | Compartilhamentos |
-|---|---|---|---|
-| Música clássica, 10 a 12/10 (18 reels) | 3.287 | 298 | 86 |
-| Gestão, reels, 13 a 17/10 (13) | 593 | 11 | 0 |
-| Gestão, cards e carrosséis, 13 a 17/10 (16) | 1.301 | 12 | 2 |
-
-- **Mais post não somou alcance:** o alcance do dia ficou parado em 6 a 7 mil com 6, 7 ou 8 posts. Diluiu o mesmo bolo.
-- **Seguidores desacelerando:** +562 e +504 por dia em 11 e 12/10 (música), depois +212, +110, +69, +85 e +50.
-- **Única melhora:** compartilhamentos por dia subiram de 1 (13 e 14/10) para 12 a 21 (16 a 18/10).
-- **Minha leitura, entregue a ele:** o problema não é o horário, é a audiência de 105 mil ter vindo pela música e
-  ainda não responder ao conteúdo de gestão. Recomendei cortar de 7 para 2 ou 3 posts por dia.
-- **Ele respondeu: os 105 mil vieram só da música clássica.** E decidiu **4 posts por dia no Instagram** e **5 reels por
-  dia no YouTube** (aplicado em 18/out; ver a seção da grade). **Medir de novo em 25/out** (feita só em 30/out, resultado logo abaixo)**:** a pergunta é se 4 por dia
-  sobe o alcance e o compartilhamento por post.
-
-### Medição de 30/out: o que os 4 posts por dia fizeram (Instagram, Zernio)
-
-| Média | 13 a 17/out (6 a 8 por dia) | 19 a 25/out (4 por dia) |
-|---|---|---|
-| Alcance por post | 1.213 | **1.375** (+13%) |
-| Compartilhamentos por post | 1,2 | **3,7** (3 vezes mais) |
-| Alcance somado por dia | 7,3 mil | 5,7 mil (−22%) |
-
-- **De 25 a 28/out o compartilhamento caiu pra menos de 1 por post**; 29/out voltou a 5 ou 6 nos três posts do dia. Os
-  posts de 26 a 30/out ainda estavam acumulando quando medi.
-- **Seguidores: +968 de 13 a 25/out (105.455 → 106.423), e −249 de 26 a 30/out (→ 106.174).** É a primeira queda desde que
-  a medição começou. **Motivo provável, na palavra dele (30/out): a mudança no perfil por volta de 26/out** (foto, nome,
-  bio, link e destaques; ele confirmou a lista: *"sim estas mudancas foram feitas"*). Em 6/nov, ver se a perda parou.
-- **Por tipo, 19 a 28/out:** frase do dia 1.494 de alcance e 3,2 compartilhamentos; Provérbios 1.426 e 3,3; carrossel
-  1.331 e 2,7; **reel 879 e 1,9, o mais fraco**. Os reels que mais compartilharam são história ou opinião forte dele
-  ("Eu errei no contrato", "Acabou o jeitinho", "Quebrar o negócio", "Faturamento é ego"); os de técnica pura (Simples,
-  academia no híbrido, dobrar a equipe) ficaram em 1.
-- **Sugestão minha:** manter os 4 por dia e medir de novo em **6/nov**, de olho na perda de seguidores.
+⚠ **A medição marcada para 6/nov não foi feita (conferido em 30/nov): segue pendente**, de olho em se a perda de
+seguidores parou.
 
 Em 13/out ele trouxe um método de terceiro (cards atribuídos a "Nardon",
 marca Advisor News) pedindo 12 posts por dia. **A regra e o que foi aceito e
 recusado estão em `_memoria/posicionamento.md`, no bloco do fim.** Duas
 coisas ficaram em aberto e são para analisar depois, não agora.
 
-**1. A medição de 25/out (feita em 30/out, resultado acima)** segue a hierarquia que virou regra:
+**1. A medição de 25/out (feita em 30/out, resumo acima e números no histórico)** segue a hierarquia que virou regra:
 **encaminhamento (compartilhamento) por post primeiro, depois alcance.** Não
 decidir por curtida nem por seguidor novo. Ferramentas:
 `analytics_get_post_timeline` e `analytics_get_daily_metrics`. Linha de base de
