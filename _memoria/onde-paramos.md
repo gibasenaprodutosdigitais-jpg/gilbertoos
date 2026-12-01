@@ -12,6 +12,8 @@
 
 ## O primeiro ato da próxima sessão
 
+**1/dez: o X (`@gilbertosenaofc`) está PARADO por decisão dele** ("pode retirar por hora, depois volto"). A Zernio pausou a conta de manhã por falta de pagamento; ele pagou às 14h e o resto da fila saiu (Instagram, TikTok, LinkedIn; o YouTube nem parou). Mas o X cobra por post de um **saldo à parte**, que está em US$ 0. Não mexi na fila: os 122 posts com X seguem agendados, a entrada do X fica esperando e falha sozinha depois de 24 h, sem custo e sem afetar as outras redes. **Pra voltar:** ele põe saldo na Zernio (Billing → add funds; ~US$ 2,50/mês no ritmo de 5 por dia) e o X volta dali pra frente sozinho.
+
 **30/nov: Provérbios de dezembro AGENDADO, de 1 a 31/12, nas 4 redes** (Instagram e YouTube 5h, TikTok 6h, X 7h):
 31 frases novas dele, foto nova dele (terno azul, cadeira de diretor), legendas minhas aprovadas por ele ("ok pode
 agendar"). IDs em `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-12.md`. Novembro saiu inteiro, sem falha nova.
