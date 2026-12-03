@@ -9,7 +9,7 @@ metadados do arquivo, para agendar de novo no futuro.
 
 | Grupo | Quantos | Pasta | Tem a gravação original? |
 |---|---|---|---|
-| Gravações do carro (v2-c01 a c26) | 26 | `reels-gravacoes-do-carro-2026-10-30` | **Sim** (`entrada-videos/longos/`): dá pra trocar tudo, até a fonte da legenda |
+| Gravações do carro (v2-c01 a c26) | 26 | `VIDEOS-JA-PUBLICADOS/reels-gravacoes-do-carro-2026-10-30` | **Sim** (`entrada-videos/longos/`): dá pra trocar tudo, até a fonte da legenda |
 | Assessoria AME (16 reels) | 16 | `sb/AME/divulgacao/reels-sem-imersao-2026-11-08` | Não: legenda e título vêm gravados na imagem |
 | 12 novos, lotes 2, 3 e 4 (editados por terceiros) | 29 | `reels-novos`, `reels-lote-2/3/4` | Não: vieram editados, com legenda na imagem |
 | Antigos do Instagram e YouTube (10 a 14/out) | 17 | `reels-antigos-amostra-2026-10-14` | Não |
@@ -53,7 +53,7 @@ metadados do arquivo, para agendar de novo no futuro.
 
 Além disso: aproximação lenta do começo ao fim, e um zoom de ritmo onde passar de 4 s sem efeito.
 
-Motor: `ferramenta/reestruturar.py` (usa a receita de corte de `reels-gravacoes-do-carro-2026-10-30/ferramenta/`).
+Motor: `ferramenta/reestruturar.py` (usa a receita de corte de `../../VIDEOS-JA-PUBLICADOS/reels-gravacoes-do-carro-2026-10-30/ferramenta/`).
 Os vídeos ficam em `videos/`, fora do GitHub (só no notebook). A conversão de cor das gravações do iPhone fica no
 scratchpad da sessão; se sumir, refazer com `avconvert` (ver a memória do vídeo HDR do iPhone).
 

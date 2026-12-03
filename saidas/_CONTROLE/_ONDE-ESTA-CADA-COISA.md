@@ -9,8 +9,8 @@
 |---|---|---|
 | **CARROSSEIS/** | tudo que é carrossel de Instagram e TikTok | 43 na fila |
 | └ `JA-FORAM-AO-AR/` | os que já foram publicados e não voltam | 2 |
-| **REELS/** | roteiros e vídeos de Reels | 23 |
-| └ `JA-FORAM-AO-AR/` | os que já foram publicados | 4 |
+| **REELS/** | roteiros e vídeos de Reels que ainda estão na fila ou por gravar | 23 |
+| **VIDEOS-JA-PUBLICADOS/** | vídeos que já saíram inteiros (reels, Shorts, aulas). Criada em 3/dez; ver o `LEIA.md` de lá | 13 |
 | **CARDS/** | as duas séries diárias: Provérbios 31 e Frase do dia | 2 |
 | **VIDEOS/** | vídeos longos, cortes e posts em vídeo | 7 |
 | **LIVROS-E-EBOOKS/** | livros, ebooks, capítulos e contratos de coautoria | 8 |
@@ -35,7 +35,7 @@
 
 **A pasta `Postados/` deixou de existir.** Os 7 carrosséis que estavam lá
 voltaram pra `CARROSSEIS/`, porque você mandou colocá-los na fila. Os 4 reels
-dela foram pra `REELS/JA-FORAM-AO-AR/`.
+dela foram pra `REELS/JA-FORAM-AO-AR/`, que em 3/dez virou parte da `VIDEOS-JA-PUBLICADOS/`.
 
 Se algo ficar difícil de achar, fala que eu movo. A pasta existe pra te servir,
 não pra eu organizar do meu jeito.

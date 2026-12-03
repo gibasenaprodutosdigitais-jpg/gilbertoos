@@ -1,5 +1,5 @@
 """Provérbios de dezembro/2026 em Short de 9 s (YouTube, TikTok e X), a partir dos cards do Instagram.
-Mesmo desenho dos Shorts de novembro (../youtube-shorts-novembro/montar.py): imagem inteira no centro com aproximação
+Mesmo desenho dos Shorts de novembro (../../VIDEOS-JA-PUBLICADOS/youtube-shorts-novembro/montar.py): imagem inteira no centro com aproximação
 lenta, fundo com a própria imagem desfocada, sem música. Também gera agenda.json com os textos de cada rede.
 Vídeos em videos/ (fora do GitHub)."""
 import os, json, subprocess

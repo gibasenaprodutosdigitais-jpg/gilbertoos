@@ -164,7 +164,8 @@ uma história, um jeito de falar — **guardar** no arquivo certo de `_memoria/`
   pela skill `direcao-de-arte` (`~/.claude/skills/direcao-de-arte/`)
 - `saidas/` — todo conteúdo gerado, em subpastas: `CARROSSEIS/`, `REELS/`,
   `CARDS/`, `NEGOCIOS-E-MARCA/`, `EVENTOS-E-PALESTRAS/`, `LIVROS-E-EBOOKS/`,
-  `MATERIAL-TECNICO/`, `POSTS-AVULSOS/` e `VIDEOS/`. Duas com sublinhado são de controle:
+  `MATERIAL-TECNICO/`, `POSTS-AVULSOS/` e `VIDEOS/`, mais a `VIDEOS-JA-PUBLICADOS/` (desde 3/dez/2026, pedido dele:
+  pasta de vídeo que já saiu inteira vai pra lá, pra não confundir com o que ainda está na fila). Duas com sublinhado são de controle:
   `_CONTROLE/` (triagens, inventários e a grade de séries) e `_capas/` (capas prontas).
   Dentro de `NEGOCIOS-E-MARCA/` fica a `Experts do GSena/`: o material dos sócios, parceiros e experts dele
   (mídia kit, brand book, logo), uma subpasta por pessoa, com a `FICHA-DO-EXPERT` (modelo de perguntas e

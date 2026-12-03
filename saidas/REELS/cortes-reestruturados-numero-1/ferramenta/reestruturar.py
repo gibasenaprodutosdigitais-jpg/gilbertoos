@@ -24,10 +24,10 @@ SDR = SCR + "/sdr"
 
 # a receita dos cortes do carro (âncoras de palavra, correções da legenda, bip)
 spec_c = importlib.util.spec_from_file_location(
-    "cortes", REPO + "/saidas/REELS/reels-gravacoes-do-carro-2026-10-30/ferramenta/cortes.py")
+    "cortes", REPO + "/saidas/VIDEOS-JA-PUBLICADOS/reels-gravacoes-do-carro-2026-10-30/ferramenta/cortes.py")
 C = importlib.util.module_from_spec(spec_c); spec_c.loader.exec_module(C)
 SPEC = {c["id"]: c for c in json.load(open(
-    REPO + "/saidas/REELS/reels-gravacoes-do-carro-2026-10-30/ferramenta/spec.json", encoding="utf-8"))}
+    REPO + "/saidas/VIDEOS-JA-PUBLICADOS/reels-gravacoes-do-carro-2026-10-30/ferramenta/spec.json", encoding="utf-8"))}
 
 W, H = 1080, 1920
 VEL = 1.22  # era 1,08, depois 1,15; ele pediu mais rápido duas vezes em 12/nov

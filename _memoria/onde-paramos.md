@@ -22,6 +22,16 @@ agendar"). IDs em `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-12.md`
 agendar"). IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`. **3/dez: a foto da frase do dia passou a trocar toda semana** (pedido e aprovação dele): 4 fotos novas do ensaio, sorrindo, com menos brilho, nos dias 8 a 31, já trocadas nos agendamentos. Janeiro segue o mesmo ritmo: 4 ou 5 fotos, uma por semana. **Janeiro:** pedir a ele foto e frases novas (Provérbios e frase do dia) até o fim de dezembro, pra 1/1 não abrir buraco. **Carrossel das 18h: 1 a 13/12 AGENDADO em 30/nov** (13 carrosséis no tema do reel do dia, `saidas/CARROSSEIS/dezembro-1-a-13/`).
 **🔴 Buraco a partir de 14/12: carrossel (18h) e reel (12h) no Instagram**; vídeos das outras redes a partir de 23/12.
 
+**3/dez: 60 reels de teste agendados no Instagram, 6 por dia de 4 a 13/12** (pedido dele: "6 por dia pelos
+próximos 10 dias a princípio"), às 7h, 10h, 14h, 16h, 20h e 22h: 42 cortes reestruturados (falas dele) e as 18
+músicas clássicas de outubro refeitas, com capa e legenda novas. Ficam por fora da grade dos 4 por dia. Ver
+`saidas/REELS/reels-de-teste-dezembro-2026-12-03/LEIA.md`. **Depois de 13/12:** ver quais o Instagram passou pros
+seguidores e perguntar se ele quer seguir.
+
+**3/dez: vídeos que já foram ao ar têm pasta própria**, `saidas/VIDEOS-JA-PUBLICADOS/` (pedido dele), com 9 pastas
+movidas de `REELS/`, `VIDEOS/` e `CARDS/` e os 4 roteiros da antiga `REELS/JA-FORAM-AO-AR/`. Regra: só entra o que
+saiu inteiro. O LEIA de lá lista o que ficou de fora; 11 pastas de vídeo estão sem registro de que saíram (perguntar a ele).
+
 (26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite, sem perda; registro em
 `cronograma-de-postagens.md`.)
 
@@ -91,7 +101,7 @@ quarta-feira, ele e o Stanley, no @stanleybittar**, pra captar e criar o desejo 
   `historico-das-frentes.md` em 8/nov.
 
 **Série "A Base da Gestão" no YouTube: as 8 aulas saíram de 19 a 26/10, sem falha na Zernio.** Segue aberto só o que
-ficou de fora: 7 gravações (lista no README de `saidas/VIDEOS/serie-a-base-da-gestao-2026-10-18/`); os dois vídeos dos
+ficou de fora: 7 gravações (lista no README de `saidas/VIDEOS-JA-PUBLICADOS/serie-a-base-da-gestao-2026-10-18/`); os dois vídeos dos
 5 G's são **decisão dele**.
 
 **Vídeo na casa do Janguiê (Muro Alto), 18/out:** imagem tratada em `~/Downloads/... - tratado.mp4`. O som do celular
@@ -319,7 +329,7 @@ pra movimentar o canal. O TikTok ficou como estava.
 | **12h** | um reel novo (lotes de 17/out) | ✅ até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) |
 | **18h** | carrossel (era 20h até 21/out; fecha o dia) | ✅ 1 a 13/12 agendados (30/nov, no tema do reel do dia); 🔴 falta de 14/12 em diante |
 
-**YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele), coberto até 22/12** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13/11 a 31/12** (novembro em `saidas/CARDS/youtube-shorts-novembro/`; dezembro em `saidas/CARDS/shorts-proverbios-dezembro/` e `saidas/CARDS/shorts-frase-do-dia-dezembro/`). Os 8 reels antigos que eram só do
+**YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele), coberto até 22/12** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13/11 a 31/12** (novembro em `saidas/VIDEOS-JA-PUBLICADOS/youtube-shorts-novembro/`; dezembro em `saidas/CARDS/shorts-proverbios-dezembro/` e `saidas/CARDS/shorts-frase-do-dia-dezembro/`). Os 8 reels antigos que eram só do
 Instagram estão como rascunho na Zernio. Detalhe e IDs em `_memoria/cronograma-de-postagens.md`.
 
 ★ **Para mover post agendado, usar `posts_update`** (a ferramenta curta do
@@ -639,7 +649,7 @@ de novo.**
 - **Victoria's Secret:** ele vai **regravar**. O vídeo diz que a venda foi de
   4 milhões de dólares e o suicídio dois anos depois; o documentado é
   1 milhão, em 1982, e a morte em agosto de 1993. O texto já escrito está em
-  `saidas/REELS/reels-a-postar-2026-10-12/fora-da-fila.json` e serve para a nova
+  `saidas/VIDEOS-JA-PUBLICADOS/reels-a-postar-2026-10-12/fora-da-fila.json` e serve para a nova
   gravação.
 - **Vídeo do Ricardo:** descartado. Quem fala é outro empresário e o CTA
   manda o seguidor para o perfil dele.
