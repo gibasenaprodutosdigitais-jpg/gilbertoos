@@ -1,6 +1,6 @@
 # Onde paramos
 
-> Estado das frentes abertas. **Atualizado em 30/nov/2026.**
+> Estado das frentes abertas. **Atualizado em 3/dez/2026.**
 >
 > Este arquivo existe para a conversa nova começar sabendo o que já foi
 > decidido, sem o Gilberto repetir nada. **Ler no início de toda sessão**, e
@@ -25,18 +25,16 @@ agendar"). IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`. **3/de
 (26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite, sem perda; registro em
 `cronograma-de-postagens.md`.)
 
-**A fila em 16/nov (noite): grade nova, decisão dele.** YouTube e TikTok com **5 por dia**, X (`@gilbertosenaofc`) com
-**5 por dia**, LinkedIn com **1 por dia útil** (ele pediu 5; aceitou 1 pela minha recomendação). Tudo coberto **até
-30/11**: 42 reels (os 8 novos dos lotes 5 e 6 + 34 cortes reestruturados) e Provérbios e frase em Shorts no TikTok e X.
-Instagram segue a grade normal até 30/11 (reels das 12h até 3/12, e os 8 novos de **4 a 11/12**). Detalhes e horários
-em `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`.
+**A grade por rede (decisão dele em 16/nov, vale desde 17/11):** YouTube e TikTok com **5 por dia**, X
+(`@gilbertosenaofc`) com **5 por dia** (parado desde 1/12, ver acima), LinkedIn com **1 por dia útil** (ele pediu 5;
+aceitou 1 pela minha recomendação). Horários em `cronograma-de-postagens.md`.
 
 **Dezembro, vídeos (16-17/nov, pedido dele: "faça somente o um"):** 61 cortes reestruturados agendados no YouTube
 (10h, 16h, 19h) e TikTok (12h, 15h, 18h) de 2 a 21/12, X no mesmo dia do YouTube, LinkedIn 1 por dia útil até 31/12.
 Ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`. **Segurados à espera dele:** "O muro" e "Olhar pro
-céu" (falam das eleições) e "O terror do split" (cita 2027 e 1º de janeiro, conferir na fonte). **Os buracos:**
-Provérbios e frase do dia em todas as redes a partir de 1/12 (ele vai ver as fotos); Instagram, carrossel a partir de 1/12
-e reel das 12h a partir de 14/12; YouTube, TikTok e X a partir de 23/12 (acabaram os cortes).
+céu" (falam das eleições) e "O terror do split" (cita 2027 e 1º de janeiro, conferir na fonte). **Os buracos (3/dez):**
+Instagram, carrossel e reel das 12h a partir de 14/12; YouTube, TikTok e X (vídeos) a partir de 23/12 (acabaram os
+cortes); Provérbios e frase do dia em todas as redes a partir de 1/1/2027 (dezembro agendado em 30/nov).
 
 **Rascunhos esquecidos:** 4 posts de 11/11 (YouTube 16h e 19h, TikTok 18h, reel de teste AME 6) seguem em rascunho
 na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Registro da pausa em `historico-das-frentes.md`.
