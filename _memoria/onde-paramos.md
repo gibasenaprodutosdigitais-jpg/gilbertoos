@@ -19,7 +19,7 @@
 agendar"). IDs em `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-12.md`. Novembro saiu inteiro, sem falha nova.
 **30/nov: frase do dia de dezembro também AGENDADA nas 4 redes** (Instagram, YouTube e TikTok 9h, X 10h): 31 frases dele
 (PDF "Dezembro empreendedor"), foto nova dele (camiseta branca, andando na rua), legendas minhas aprovadas ("pode
-agendar"). IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`. **Janeiro:** pedir a ele foto e frases novas (Provérbios e frase do dia) até o fim de dezembro, pra 1/1 não abrir buraco. **Carrossel das 18h: 1 a 13/12 AGENDADO em 30/nov** (13 carrosséis no tema do reel do dia, `saidas/CARROSSEIS/dezembro-1-a-13/`).
+agendar"). IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2026-12.md`. **3/dez: a foto da frase do dia passou a trocar toda semana** (pedido e aprovação dele): 4 fotos novas do ensaio, sorrindo, com menos brilho, nos dias 8 a 31, já trocadas nos agendamentos. Janeiro segue o mesmo ritmo: 4 ou 5 fotos, uma por semana. **Janeiro:** pedir a ele foto e frases novas (Provérbios e frase do dia) até o fim de dezembro, pra 1/1 não abrir buraco. **Carrossel das 18h: 1 a 13/12 AGENDADO em 30/nov** (13 carrosséis no tema do reel do dia, `saidas/CARROSSEIS/dezembro-1-a-13/`).
 **🔴 Buraco a partir de 14/12: carrossel (18h) e reel (12h) no Instagram**; vídeos das outras redes a partir de 23/12.
 
 (26/nov: a Zernio ficou pausada por falta de pagamento de manhã e voltou à noite, sem perda; registro em

@@ -2,7 +2,21 @@
 
 Agendada em 30/nov/2026 com o ok dele (*"pode agendar"*). As 31 frases são dele (PDF "Escrever frases empreendedoras",
 na Downloads, tema "Dezembro empreendedor"), sem mudar uma palavra. Foto nova dele (camiseta branca e jeans, andando na
-rua), assentada em `assets/foto-dezembro.jpg`. Cards em `jpg-dezembro/`, legendas em `frases-dezembro.json` (escritas
+rua), assentada em `assets/foto-dezembro.jpg`.
+
+**3/dez: a foto passou a trocar toda semana** (pedido dele: "alternando toda semana e não a mesma pro mês todo", fotos mais claras, sorrindo, e tratadas com menos brilho; ele viu a prévia e aprovou: "ok aprovado"). Todas do ensaio do Bernardo Coelho (`~/Pictures/gilbertosena-photo-download-1of1/fotos/`), assentadas por `assets/assentar-fotos-semanais.js` com o filtro `brightness(.84) contrast(1.06) saturate(.92)`:
+
+| Dias | Foto | Arquivo |
+|---|---|---|
+| 1 a 7 | camiseta branca, andando na rua (a original do mês) | `assets/foto-dezembro.jpg` |
+| 8 a 14 | camisa branca, de pé, mãos juntas, sorrindo (ensaio 43) | `assets/foto-dez-sem2.jpg` |
+| 15 a 21 | suéter preto, mão no ombro, sorrindo (ensaio 13) | `assets/foto-dez-sem3.jpg` |
+| 22 a 28 | blazer cinza, mãos entrelaçadas, sorrindo (ensaio 108) | `assets/foto-dez-sem4.jpg` |
+| 29 a 31 | camisa preta, braços cruzados, sorriso leve (ensaio 76) | `assets/foto-dez-sem5.jpg` |
+
+Os cards e os Shorts de 8 a 31 foram refeitos e trocados nos mesmos agendamentos (só a mídia; legenda, título e horário iguais). Os IDs abaixo não mudaram.
+
+Cards em `jpg-dezembro/`, legendas em `frases-dezembro.json` (escritas
 por mim, aprovadas junto). Horário de Brasília:
 
 - **Instagram 9h** (12:00 UTC): card + legenda.
