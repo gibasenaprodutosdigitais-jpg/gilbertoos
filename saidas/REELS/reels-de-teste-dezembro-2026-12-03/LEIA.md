@@ -10,6 +10,10 @@ no reels de teste" e "são 6 por dia pelos próximos 10 dias a princípio".
 - **Mistura:** de 4 a 11/12, 4 falas dele + 2 de música por dia; em 12 e 13/12, 5 falas + 1 música.
   São 42 falas e 18 músicas.
 - Agendados e conferidos em 3/dez: **60 de 60**, sem horário repetido. IDs no `plano.json`.
+- **9/dez, pedido dele ("podemos soltar as de sinfonias no reels normal"):** as 8 músicas que ainda estavam na fila
+  (m06, m18, m07, m08, m09, m10, m11, m12) saíram do teste e vão como **reel normal**, no mesmo dia e hora. As falas
+  seguem como teste. Motivo: até 8/12 a música teve de 128 a 1.405 views com quem não segue, e as falas, de 19 a 69.
+  As 10 músicas que já saíram como teste ficam como estão.
 
 ## As falas (42)
 
