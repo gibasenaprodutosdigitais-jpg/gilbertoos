@@ -22,16 +22,16 @@ quem está do outro lado") está pronto com bip no nome e nas partes delicadas, 
 aprovar, entra em 23/01. Cards (Provérbios e frase do dia) **não** vão pro Facebook; perguntar se ele quer.
 **A fila de reel e carrossel acaba em 22/01**: preparar o próximo lote até meados de janeiro.
 
-**16/dez, falhas sem registro até hoje:** (1) o **carrossel de 8/12 às 18h, "Todo mundo quer vender mais. Você dá conta
+**16/dez, falhas sem registro até hoje** (conferido de novo em 18/dez: nenhuma falha nova desde 15/12): (1) o **carrossel de 8/12 às 18h, "Todo mundo quer vender mais. Você dá conta
 de entregar?"** (ID `6b0deb628712b15cb2c10188`) não saiu: o Instagram recusou a imagem e pediu novo envio. A data passou;
-a sugestão é encaixar no buraco das 18h, reenviando as imagens. (2) O vídeo **"Há uns meses entrei numa sociedade
+pode ser reenviado num dia que ele escolher. (2) O vídeo **"Há uns meses entrei numa sociedade
 emocional"** não saiu no **TikTok** em 14/12 (o TikTok ficou 48 h processando e desistiu); nas outras redes saiu.
 Devolver à fila do TikTok num horário livre.
 
 **🔴 Janeiro: faltam a foto e as frases novas** (Provérbios e frase do dia). Sem elas até o fim de dezembro, as duas
 séries param em 1/1 em todas as redes.
 
-**1/dez: o X (`@gilbertosenaofc`) está PARADO por decisão dele** ("pode retirar por hora, depois volto"). A Zernio pausou a conta de manhã por falta de pagamento; ele pagou às 14h e o resto da fila saiu (Instagram, TikTok, LinkedIn; o YouTube nem parou). Mas o X cobra por post de um **saldo à parte**, que está em US$ 0. Não mexi na fila: os 122 posts com X seguem agendados, a entrada do X fica esperando e falha sozinha depois de 24 h, sem custo e sem afetar as outras redes. **Pra voltar:** ele põe saldo na Zernio (Billing → add funds; ~US$ 2,50/mês no ritmo de 5 por dia) e o X volta dali pra frente sozinho.
+**18/dez: ele desligou o X na Zernio** (palavra dele, às 21h10). **1/dez: o X (`@gilbertosenaofc`) está PARADO por decisão dele** ("pode retirar por hora, depois volto"). A Zernio pausou a conta de manhã por falta de pagamento; ele pagou às 14h e o resto da fila saiu (Instagram, TikTok, LinkedIn; o YouTube nem parou). Mas o X cobra por post de um **saldo à parte**, que está em US$ 0. Não mexi na fila: os 122 posts com X seguem agendados, a entrada do X fica esperando e falha sozinha depois de 24 h, sem custo e sem afetar as outras redes. **Pra voltar:** ele põe saldo na Zernio (Billing → add funds; ~US$ 2,50/mês no ritmo de 5 por dia) e o X volta dali pra frente sozinho.
 
 **30/nov: Provérbios de dezembro AGENDADO, de 1 a 31/12, nas 4 redes** (Instagram e YouTube 5h, TikTok 6h, X 7h):
 31 frases novas dele, foto nova dele (terno azul, cadeira de diretor), legendas minhas aprovadas por ele ("ok pode
@@ -46,8 +46,8 @@ próximos 10 dias a princípio"), às 7h, 10h, 14h, 16h, 20h e 22h: 42 cortes re
 músicas clássicas de outubro refeitas, com capa e legenda novas. Ficam por fora da grade dos 4 por dia. Ver
 `saidas/REELS/reels-de-teste-dezembro-2026-12-03/LEIA.md`. **9/dez (pedido dele):** as 8 músicas que ainda estavam na
 fila (m06 a m12 e m18) saíram como **reel normal**; as falas seguiram como teste (até 8/12, música de 128 a 1.405 views
-de quem não segue, falas de 19 a 69). **Acabaram em 13/12.** Falta ver o resultado final e levar a ele; com o reel do
-Instagram liberado de novo em 18/dez só pra 1 reel por dia; não agendar teste novo sem ele pedir.
+de quem não segue, falas de 19 a 69). **Acabaram em 13/12.** Falta ver o resultado final e levar a ele. O reel do Instagram foi liberado de novo em 18/dez só pra 1 por dia:
+não agendar teste novo sem ele pedir.
 
 **3/dez: vídeos que já foram ao ar têm pasta própria**, `saidas/VIDEOS-JA-PUBLICADOS/` (pedido dele), com 9 pastas
 movidas de `REELS/`, `VIDEOS/` e `CARDS/` e os 4 roteiros da antiga `REELS/JA-FORAM-AO-AR/`. Regra: só entra o que
@@ -64,8 +64,8 @@ aceitou 1 pela minha recomendação). Horários em `cronograma-de-postagens.md`.
 (10h, 16h, 19h) e TikTok (12h, 15h, 18h) de 2 a 21/12, X no mesmo dia do YouTube, LinkedIn 1 por dia útil até 31/12.
 Ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`. **Segurados à espera dele:** "O muro" e "Olhar pro
 céu" (falam das eleições) e "O terror do split" (cita 2027 e 1º de janeiro, conferir na fonte). **Os buracos (3/dez):**
-Instagram, carrossel e reel das 12h a partir de 14/12; YouTube, TikTok e X (vídeos) a partir de 23/12 (acabaram os
-cortes); Provérbios e frase do dia em todas as redes a partir de 1/1/2027 (dezembro agendado em 30/nov).
+Instagram, carrossel e reel das 12h a partir de 14/12; YouTube e TikTok (vídeos) caem de 3 por dia pra 1 por dia de 23/12 a 22/01 (só o reel do
+Instagram, desde 18/dez); Provérbios e frase do dia em todas as redes a partir de 1/1/2027 (dezembro agendado em 30/nov).
 
 **Rascunhos esquecidos:** 4 posts de 11/11 (YouTube 16h e 19h, TikTok 18h, reel de teste AME 6) seguem em rascunho
 na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Registro da pausa em `historico-das-frentes.md`.
@@ -76,7 +76,7 @@ na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Reg
 |---|---|---|
 | **Assessoria AME** (desde 8/nov; a imersão de 14 e 15/nov foi **cancelada**) | ficha de interesse em assessoria-ame.vercel.app; os 16 reels sem a imersão saíram nas três redes (o último no TikTok em 24/11); lives toda quarta no @stanleybittar | ele trocar o link da bio; rever pra assessoria os contratos do Choque de Ordem e da Escala Blindada; advogado conferir as regras CFM/CFO; logo original |
 | **Fila do Instagram** | novembro saiu inteiro (Provérbios, frase do dia e carrossel até 30/11; os carrosséis de 17 a 30/11 com a marca d'água da Business Advisor Consult); reels das 12h agendados até 13/12 (os 8 novos de 4 a 11/12, o 58 e o 60 em 12 e 13/12) | Provérbios e frase do dia de dezembro agendados (30/nov); carrosséis de 1 a 13/12 agendados (30/nov); buraco de 14 a 18/12; **reel (12h) e carrossel (18h) de 19/12 a 22/01 agendados em 18/dez**, também na página do Facebook |
-| **YouTube, TikTok, X e LinkedIn** (grade de 16/11) | 5 por dia no YouTube, TikTok e X; 1 por dia útil no LinkedIn; tudo até **30/11** (ver `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`) | vídeos de dezembro agendados em 17/nov até 21/12 (YouTube e X até 22/12, TikTok até 23/12, LinkedIn até 31/12; ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`); Provérbios e frase do dia de dezembro agendados em 30/nov (até 31/12, nas 3 redes); faltam os vídeos de 23/12 em diante |
+| **YouTube, TikTok, X e LinkedIn** (grade de 16/11) | 5 por dia no YouTube, TikTok e X; 1 por dia útil no LinkedIn; tudo até **30/11** (ver `saidas/REELS/reels-lote-5-e-6-2026-11-16/LEIA.md`) | vídeos de dezembro agendados em 17/nov até 21/12 (YouTube e X até 22/12, TikTok até 23/12, LinkedIn até 31/12; ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`); Provérbios e frase do dia de dezembro agendados em 30/nov (até 31/12, nas 3 redes); de 23/12 a 22/01 YouTube e TikTok ficam com 1 reel por dia (13h e 14h, o mesmo do Instagram, agendado em 18/dez); o X foi desligado por ele em 18/dez |
 | **Caixinhas do Instagram** (reforma por atividade; gestão e dinheiro) | 2 prontas em `saidas/POSTS-AVULSOS/`, 12 perguntas e respostas cada, com texto de chamada e título da figurinha; roteiro interativo em https://claude.ai/artifact/EkQXdnEcyZDr1PGaLtCam6 (31/out) | ele publicar, uma caixinha por dia, e responder as perguntas reais usando o roteiro |
 | **Café com Advisor** (série de Reels, chegou em 19/nov) | pasta própria em `saidas/REELS/cafe-com-advisor/` com os 2 documentos dele (o projeto da 1ª temporada e a estratégia completa) e o resumo no `LEIA.md`: marca de conteúdo permanente pra posicionar ele como advisor e gerar contratos de advisory; 7 episódios de ~30 s, um negócio por dia (hamburgueria, pizzaria, oficina, mercearia, sorveteria, serviços elétricos, construção), com roteiros, abertura, fecho e frase de essência prontos; depois, 2ª temporada (clínicas, academias, restaurantes, lojas, imobiliárias, transportadoras, tecnologia) e o quadro "Me entrega seu negócio por 30 minutos" com empresário real | decidir com ele se cada roteiro ganha um caso dele e um ângulo tributário; cortar os roteiros pra caber em 30 s; o visual (os documentos pedem preto e dourado, que bate com a regra da direção de arte); gravar os 7 em lote; data na grade |
 | **Reels "O Preço do Amanhã"** | roteiro pronto (`saidas/REELS/reels-preco-do-amanha-2026-10-30/`) | ele gravar; a frase final é sugestão minha |
