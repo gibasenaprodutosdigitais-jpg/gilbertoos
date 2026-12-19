@@ -1,0 +1,215 @@
+{
+ "regra": "1 reel por dia (lotes 8, 9, 10 alternados) + 1 carrossel do mesmo reel. Instagram e Facebook (página Gilberto Sena, 6b25cbd1aa0f64ea47e611ec, pedido dele em 18/12) reel 12h, YouTube 13h, TikTok 14h, carrossel Instagram e Facebook 18h (Brasília). Sem YouTube nos de Marvel/fé no cinema (g63, g64, g66, g67, g70). X fora (sem saldo). LinkedIn fora.",
+ "dias": {
+  "2026-12-19": {
+   "reel": "g63",
+   "redes": "instagram+facebook+tiktok",
+   "post_reel": "6b25cb176d2ba27c5baece19",
+   "post_carrossel": "6b25c84ad55361dd95db882f"
+  },
+  "2026-12-20": {
+   "reel": "g71",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25cb2f6d2ba27c5baece95",
+   "post_carrossel": "6b25c84bd55361dd95db883e"
+  },
+  "2026-12-21": {
+   "reel": "g81",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25cb31f002d2cec06d6374",
+   "post_carrossel": "6b25cc32d73658c937ef935a"
+  },
+  "2026-12-22": {
+   "reel": "g64",
+   "redes": "instagram+facebook+tiktok",
+   "post_reel": "6b25cb34d66b86e974de03a2",
+   "post_carrossel": "6b25cc34d73658c937ef9376"
+  },
+  "2026-12-23": {
+   "reel": "g72",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25cd8d7fcc36d222a1de4c",
+   "post_carrossel": "6b25cdb428a2ae70d03a46de"
+  },
+  "2026-12-24": {
+   "reel": "g82",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25cdb67fcc36d222a1deeb",
+   "post_carrossel": "6b25cdb8d66b86e974de082d"
+  },
+  "2026-12-25": {
+   "reel": "g73",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25cdba28a2ae70d03a4709",
+   "post_carrossel": "6b25cdbd9ce37bf88853390f"
+  },
+  "2026-12-26": {
+   "reel": "g65",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d01c3dee38dbfd375bfa",
+   "post_carrossel": "6b25d01e426585c81ffab333"
+  },
+  "2026-12-27": {
+   "reel": "g83",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d01fc23ce6d4536ac14a",
+   "post_carrossel": "6b25d0218cf4c077ca2ed112"
+  },
+  "2026-12-28": {
+   "reel": "g66",
+   "redes": "instagram+facebook+tiktok",
+   "post_reel": "6b25d023201c3709171f9c5f",
+   "post_carrossel": "6b25d0263dee38dbfd375c1f"
+  },
+  "2026-12-29": {
+   "reel": "g74",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d027426585c81ffab350",
+   "post_carrossel": "6b25d0293dee38dbfd375c43"
+  },
+  "2026-12-30": {
+   "reel": "g84",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d180ae688c81c34ee071",
+   "post_carrossel": "6b25d1873bc8a31ce9eb9a14"
+  },
+  "2026-12-31": {
+   "reel": "g67",
+   "redes": "instagram+facebook+tiktok",
+   "post_reel": "6b25d189ae688c81c34ee099",
+   "post_carrossel": "6b25d18dae688c81c34ee0aa"
+  },
+  "2027-01-01": {
+   "reel": "g75",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d10b32cf3348419dbabd",
+   "post_carrossel": "6b25d10d32cf3348419dbacd"
+  },
+  "2027-01-02": {
+   "reel": "g85",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d10f6923bd8103e5d2f1",
+   "post_carrossel": "6b25d11032cf3348419dbae8"
+  },
+  "2027-01-03": {
+   "reel": "g69",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d2fdf098dfb7edec8984",
+   "post_carrossel": "6b25d30018653cf2c1d9e6e0"
+  },
+  "2027-01-04": {
+   "reel": "g76",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d4cc1e92ece026410741",
+   "post_carrossel": "6b25d4cf1e92ece02641074c"
+  },
+  "2027-01-05": {
+   "reel": "g86",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d302b9132f1e96e912bd",
+   "post_carrossel": "6b25d304f098dfb7edec899f"
+  },
+  "2027-01-06": {
+   "reel": "g70",
+   "redes": "instagram+facebook+tiktok",
+   "post_reel": "6b25d306dfb3b7ed6da00881",
+   "post_carrossel": "6b25d30812b200e21f06a014"
+  },
+  "2027-01-07": {
+   "reel": "g87",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d4d3d4d38abe7c700716",
+   "post_carrossel": "6b25d4d696ff022a5321ab76"
+  },
+  "2027-01-08": {
+   "reel": "g78",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d4d82195d2f1377e933d",
+   "post_carrossel": "6b25d4da3b9d6f1399598176"
+  },
+  "2027-01-09": {
+   "reel": "g88",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d4dca1a6c09e1bffb729",
+   "post_carrossel": "6b25d4df643a7e84d5d675c9"
+  },
+  "2027-01-10": {
+   "reel": "g79",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d6f06ad9b60fb1bbb4f0",
+   "post_carrossel": "6b25d6f3bdcbd4883320f004"
+  },
+  "2027-01-11": {
+   "reel": "g89",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d6f46ad9b60fb1bbb51b",
+   "post_carrossel": "6b25d6f686da15eed15f2686"
+  },
+  "2027-01-12": {
+   "reel": "g80",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d4e015eee85f2fea0673",
+   "post_carrossel": "6b25d4e2038b77b7ab5a164b"
+  },
+  "2027-01-13": {
+   "reel": "g90",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d716dec7eba337da1354",
+   "post_carrossel": "6b25d71b8b1b3b16036b3b25"
+  },
+  "2027-01-14": {
+   "reel": "g91",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d71e7aaf6cb0d43f499e",
+   "post_carrossel": "6b25d720bc1b5adffa283e5c"
+  },
+  "2027-01-15": {
+   "reel": "g92",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d74ed8443ea7e2a3dc77",
+   "post_carrossel": "6b25d7517aaf6cb0d43f4a5f"
+  },
+  "2027-01-16": {
+   "reel": "g93",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d7538b1b3b16036b3bd9",
+   "post_carrossel": "6b25d75553fb2d1a28063e16"
+  },
+  "2027-01-17": {
+   "reel": "g94",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d7ba7d4c5438c01eed48",
+   "post_carrossel": "6b25d7bd7d4c5438c01eed57"
+  },
+  "2027-01-18": {
+   "reel": "g95",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d75753fb2d1a28063e2c",
+   "post_carrossel": "6b25d759ded1cefa299b9286"
+  },
+  "2027-01-19": {
+   "reel": "g96",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d8237d4c5438c01eef1a",
+   "post_carrossel": "6b25d826349c27ac306b59ac"
+  },
+  "2027-01-20": {
+   "reel": "g97",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d8289ab4df4ca0f77573",
+   "post_carrossel": "6b25d82a8b1b3b16036b3e15"
+  },
+  "2027-01-21": {
+   "reel": "g98",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d84b115ee401a1226ba4",
+   "post_carrossel": "6b25d84d572f7383cf2e6c03"
+  },
+  "2027-01-22": {
+   "reel": "g99",
+   "redes": "instagram+facebook+youtube+tiktok",
+   "post_reel": "6b25d84fe47e2d060390afb2",
+   "post_carrossel": "6b25d8518106c9afbe5c798e"
+  }
+ }
+}
