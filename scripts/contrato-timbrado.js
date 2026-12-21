@@ -17,7 +17,8 @@ const {
 
 const [, , entrada, saida, logoPath, marcaPath, rodape] = process.argv;
 const TINTA = '1E2328', CINZA = '6B7078', LINHA = 'B9BDC2', FUNDO = 'F1F2F3';
-const FONTE = 'Georgia';
+const FONTE = process.env.FONTE || 'Georgia'; // ex.: FONTE="Times New Roman"
+const ESC = Number(process.env.ESCALA || 1); // ex.: ESCALA=1.1 aumenta todos os tamanhos em 10%
 const UTIL = convertMillimetersToTwip(166); // A4 menos 22 mm de cada lado
 const EMU_MM = 3.7795; // px por mm a 96 dpi
 
@@ -43,7 +44,7 @@ function runs(texto, base = {}) {
   return out;
 }
 
-const borda = { style: BorderStyle.SINGLE, size: 4, color: LINHA };
+const borda = { style: BorderStyle.SINGLE, size: Math.round(4 * ESC), color: LINHA };
 function tabela(linhas) {
   linhas = linhas.filter((l) => !/^\|[\s\-|:]+\|$/.test(l));
   const ncol = linhas[0].trim().replace(/^\||\|$/g, '').split('|').length;
@@ -56,7 +57,7 @@ function tabela(linhas) {
       shading: i === 0 ? { type: ShadingType.CLEAR, color: 'auto', fill: FUNDO } : undefined,
       margins: { top: 60, bottom: 60, left: 100, right: 100 },
       borders: { top: borda, bottom: borda, left: borda, right: borda },
-      children: [new Paragraph({ children: runs(c.trim(), { size: 18, bold: i === 0 ? true : undefined, font: FONTE, color: TINTA }) })],
+      children: [new Paragraph({ children: runs(c.trim(), { size: Math.round(18 * ESC), bold: i === 0 ? true : undefined, font: FONTE, color: TINTA }) })],
     })),
   }));
   return new Table({ rows, columnWidths: larg, width: { size: UTIL, type: WidthType.DXA } });
@@ -73,15 +74,15 @@ function corpo(md) {
     if (!s || s === '---') continue;
     if (s === '[[quebra]]') { out.push(new Paragraph({ children: [], pageBreakBefore: true })); continue; }
     const p = (filhos, extra = {}) => out.push(new Paragraph({ children: filhos, spacing: { after: 120, line: 290 }, ...extra }));
-    if (s.startsWith('# ')) p(runs(s.slice(2), { size: 30, bold: true, font: FONTE, color: TINTA }), { alignment: AlignmentType.CENTER, spacing: { after: 80 } });
-    else if (s.startsWith('### ')) p(runs(s.slice(4), { size: 22, bold: true, font: FONTE, color: TINTA }), { spacing: { before: 160, after: 80 } });
-    else if (s.startsWith('## ')) p(runs(s.slice(3).toUpperCase(), { size: 22, bold: true, font: FONTE, color: TINTA }), {
+    if (s.startsWith('# ')) p(runs(s.slice(2), { size: Math.round(30 * ESC), bold: true, font: FONTE, color: TINTA }), { alignment: AlignmentType.CENTER, spacing: { after: 80 } });
+    else if (s.startsWith('### ')) p(runs(s.slice(4), { size: Math.round(22 * ESC), bold: true, font: FONTE, color: TINTA }), { spacing: { before: 160, after: 80 } });
+    else if (s.startsWith('## ')) p(runs(s.slice(3).toUpperCase(), { size: Math.round(22 * ESC), bold: true, font: FONTE, color: TINTA }), {
       pageBreakBefore: s.slice(3).startsWith('Anexo'), keepNext: true,
-      spacing: { before: 280, after: 120 }, border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: LINHA, space: 2 } },
+      spacing: { before: 280, after: 120 }, border: { bottom: { style: BorderStyle.SINGLE, size: Math.round(4 * ESC), color: LINHA, space: 2 } },
     });
-    else if (s.startsWith('> ')) p(runs(s.slice(2), { size: 20, italics: true, font: FONTE, color: CINZA }), { indent: { left: 400 } });
+    else if (s.startsWith('> ')) p(runs(s.slice(2), { size: Math.round(20 * ESC), italics: true, font: FONTE, color: CINZA }), { indent: { left: 400 } });
     else if (/^_{5,}/.test(s)) p([new TextRun({ text: s, font: FONTE, color: TINTA })], { spacing: { before: 360, after: 0 } });
-    else p(runs(s, { size: 21, font: FONTE, color: TINTA }), { alignment: AlignmentType.JUSTIFIED });
+    else p(runs(s, { size: Math.round(21 * ESC), font: FONTE, color: TINTA }), { alignment: AlignmentType.JUSTIFIED });
   }
   return out;
 }
@@ -107,7 +108,7 @@ const cabecalho = new Header({
         }),
       ],
     }),
-    new Paragraph({ border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: LINHA, space: 4 } }, children: [] }),
+    new Paragraph({ border: { bottom: { style: BorderStyle.SINGLE, size: Math.round(4 * ESC), color: LINHA, space: 4 } }, children: [] }),
   ],
 });
 
@@ -115,13 +116,13 @@ const rodapeEl = new Footer({
   children: [
     new Paragraph({
       alignment: AlignmentType.CENTER,
-      border: { top: { style: BorderStyle.SINGLE, size: 4, color: LINHA, space: 4 } },
-      children: [new TextRun({ text: rodape, size: 15, font: FONTE, color: CINZA })],
+      border: { top: { style: BorderStyle.SINGLE, size: Math.round(4 * ESC), color: LINHA, space: 4 } },
+      children: [new TextRun({ text: rodape, size: Math.round(15 * ESC), font: FONTE, color: CINZA })],
     }),
     new Paragraph({
       alignment: AlignmentType.CENTER,
       children: [
-        new TextRun({ children: ['Página ', PageNumber.CURRENT, ' de ', PageNumber.TOTAL_PAGES], size: 15, font: FONTE, color: CINZA }),
+        new TextRun({ children: ['Página ', PageNumber.CURRENT, ' de ', PageNumber.TOTAL_PAGES], size: Math.round(15 * ESC), font: FONTE, color: CINZA }),
       ],
     }),
   ],
