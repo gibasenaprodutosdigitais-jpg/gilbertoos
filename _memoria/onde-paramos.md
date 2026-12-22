@@ -1,6 +1,6 @@
 # Onde paramos
 
-> Estado das frentes abertas. **Atualizado em 18/dez/2026.**
+> Estado das frentes abertas. **Atualizado em 21/dez/2026.**
 >
 > Este arquivo existe para a conversa nova começar sabendo o que já foi
 > decidido, sem o Gilberto repetir nada. **Ler no início de toda sessão**, e
@@ -14,7 +14,7 @@
 
 **18/dez: reel do Instagram LIBERADO de novo (pedido dele), 1 por dia, lotes 8, 9 e 10 alternados, de 19/12 a
 22/01.** Cada dia tem **reel às 12h + carrossel às 18h feito a partir do mesmo reel**, no Instagram **e na página
-"Gilberto Sena" do Facebook** (ligada em 18/dez, só essa página; o acesso vence em 7/fev/2027, religar antes). O mesmo
+"Gilberto Sena" do Facebook** (ligada em 18/dez, só essa página; o acesso vence em 7/fev/2027, religar antes). **Os acessos do LinkedIn e do Instagram vencem em 15/01 e 16/01/2027** (visto na Zernio em 21/dez; podem renovar sozinhos, conferir na véspera). O mesmo
 reel vai pro **YouTube às 13h e TikTok às 14h** (sem YouTube nos reels 63, 64, 66, 67 e 70). X e LinkedIn ficam fora.
 Capas novas no estilo "viral" aprovadas por ele. Tudo em `saidas/REELS/reels-lotes-8-9-10-2026-12-18/LEIA.md` (IDs no
 `plano-agendamento.json`) e `saidas/CARROSSEIS/reels-lotes-8-9-10-dez-jan/`. **Falta:** o **reel 77** ("Você não sabe
