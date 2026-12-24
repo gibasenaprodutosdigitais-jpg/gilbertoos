@@ -1,10 +1,10 @@
-"""Vídeo de Natal da Família G Sena: a ilustração vira a foto real. 1080x1920, 30 fps, 15 s.
+"""Vídeo de Natal da Família G Sena: a ilustração vira a foto real. 1080x1920, 30 fps, 30 s.
 Direção: Noite de Cinema (fundo #0B0B0F, tinta #EDEAE4, acento #D9A05B; Didot + Avenir Next)."""
 import subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-W, H, FPS, DUR = 1080, 1920, 30, 15.0
+W, H, FPS, DUR = 1080, 1920, 30, 30.0
 FUNDO, TINTA, ACENTO = (11, 11, 15), (237, 234, 228), (217, 160, 91)
 DIDOT = "/System/Library/Fonts/Supplemental/Didot.ttc"
 AVENIR = "/System/Library/Fonts/Avenir Next.ttc"
@@ -31,7 +31,7 @@ def ease(x):
     return x * x * (3 - 2 * x)
 
 def quadro(img, t):
-    s = 1.0 + 0.08 * ease(t / DUR)  # zoom lento contínuo
+    s = 1.0 + 0.10 * ease(t / DUR)  # zoom lento contínuo
     lado = int(round(IMG * s))
     r = img.resize((lado, lado), Image.LANCZOS)
     x0 = (lado - IMG) // 2
@@ -62,6 +62,10 @@ def _verso(d):
     d.text((W / 2, Y_TIT + 285), "“Eu e a minha casa", font=f_verso, fill=TINTA + (255,), anchor="mt")
     d.text((W / 2, Y_TIT + 351), "serviremos ao Senhor.”", font=f_verso, fill=TINTA + (255,), anchor="mt")
 c_verso = camada(_verso)
+def _frase(d):
+    d.text((W / 2, Y_TIT + 300), "Nossa maior riqueza", font=f_verso, fill=TINTA + (255,), anchor="mt")
+    d.text((W / 2, Y_TIT + 366), "é ter uns aos outros.", font=f_verso, fill=TINTA + (255,), anchor="mt")
+c_frase = camada(_frase)
 c_ref = camada(lambda d: texto_espacado(d, (W / 2, Y_TIT + 433), "JOSUÉ 24:15", f_ref, (200, 197, 190, 255), 7))
 
 def aplica(base, cam, alfa, dy):
@@ -89,23 +93,25 @@ ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error",
 N = int(DUR * FPS)
 for i in range(N):
     t = i / FPS
-    mistura = ease((t - 5.0) / 2.2)  # 5,0 s a 7,2 s: a ilustração vira foto
+    mistura = ease((t - 8.0) / 2.8)  # 8,0 s a 10,8 s: a ilustração vira foto
     a = quadro(ilu, t) if mistura < 1 else None
     b = quadro(foto, t) if mistura > 0 else None
     img = a if b is None else (b if a is None else Image.blend(a, b, mistura))
     base = Image.new("RGBA", (W, H), FUNDO + (255,))
     base.paste(img, (0, IMG_Y), mask)
-    for cam, ini in ((c_titulo, 1.0), (c_marca, 2.0)):
+    for cam, ini in ((c_titulo, 1.5), (c_marca, 2.8)):
         p, dy = entra(t, ini)
         aplica(base, cam, p, dy)
-    p, dy = entra(t, 8.6, 1.2, 18); aplica(base, c_verso, p, dy)
-    p, dy = entra(t, 9.4, 1.0, 12); aplica(base, c_ref, p, dy)
+    sai = 1 - ease((t - 20.5) / 0.9)  # o versículo sai pra entrar a frase
+    p, dy = entra(t, 13.0, 1.2, 18); aplica(base, c_verso, p * sai, dy)
+    p, dy = entra(t, 13.8, 1.0, 12); aplica(base, c_ref, p * sai, dy)
+    p, dy = entra(t, 21.8, 1.4, 18); aplica(base, c_frase, p, dy)
     # abre e fecha no escuro
     luz = min(ease(t / 0.8), ease((DUR - t) / 0.7))
     frame = base.convert("RGB")
     if luz < 1:
         frame = Image.blend(Image.new("RGB", (W, H), FUNDO), frame, luz)
-    if i == int(12.0 * FPS):
+    if i == int(17.0 * FPS):
         frame.save(capa, quality=92)
     ff.stdin.write(frame.tobytes())
 ff.stdin.close(); ff.wait()
