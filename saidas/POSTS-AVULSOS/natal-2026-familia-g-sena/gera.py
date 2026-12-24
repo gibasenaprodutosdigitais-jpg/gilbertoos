@@ -54,6 +54,7 @@ f_titulo = ImageFont.truetype(DIDOT, 156, index=0)
 f_marca = ImageFont.truetype(AVENIR, 34, index=5)
 f_verso = ImageFont.truetype(DIDOT, 52, index=1)
 f_ref = ImageFont.truetype(AVENIR, 27, index=5)
+f_assin = ImageFont.truetype("/System/Library/Fonts/Supplemental/SnellRoundhand.ttc", 138, index=1)  # Snell Roundhand Bold
 
 Y_TIT = 1140
 c_titulo = camada(lambda d: d.text((W / 2, Y_TIT), "Feliz Natal", font=f_titulo, fill=TINTA + (255,), anchor="mt"))
@@ -66,6 +67,7 @@ def _frase(d):
     d.text((W / 2, Y_TIT + 300), "Nossa maior riqueza", font=f_verso, fill=TINTA + (255,), anchor="mt")
     d.text((W / 2, Y_TIT + 366), "é ter uns aos outros.", font=f_verso, fill=TINTA + (255,), anchor="mt")
 c_frase = camada(_frase)
+c_assin = camada(lambda d: d.text((W / 2, Y_TIT + 225), "Família G Sena", font=f_assin, fill=ACENTO + (255,), anchor="mt"))
 c_ref = camada(lambda d: texto_espacado(d, (W / 2, Y_TIT + 433), "JOSUÉ 24:15", f_ref, (200, 197, 190, 255), 7))
 
 def aplica(base, cam, alfa, dy):
@@ -99,13 +101,14 @@ for i in range(N):
     img = a if b is None else (b if a is None else Image.blend(a, b, mistura))
     base = Image.new("RGBA", (W, H), FUNDO + (255,))
     base.paste(img, (0, IMG_Y), mask)
-    for cam, ini in ((c_titulo, 1.5), (c_marca, 2.8)):
-        p, dy = entra(t, ini)
-        aplica(base, cam, p, dy)
-    sai = 1 - ease((t - 20.5) / 0.9)  # o versículo sai pra entrar a frase
+    p, dy = entra(t, 1.5); aplica(base, c_titulo, p, dy)
+    fim = 1 - ease((t - 24.2) / 0.7)  # a frase e a marca pequena saem pra entrar o nome grande
+    p, dy = entra(t, 2.8); aplica(base, c_marca, p * fim, dy)
+    sai = 1 - ease((t - 19.4) / 0.8)  # o versículo sai pra entrar a frase
     p, dy = entra(t, 13.0, 1.2, 18); aplica(base, c_verso, p * sai, dy)
     p, dy = entra(t, 13.8, 1.0, 12); aplica(base, c_ref, p * sai, dy)
-    p, dy = entra(t, 21.8, 1.4, 18); aplica(base, c_frase, p, dy)
+    p, dy = entra(t, 20.2, 1.2, 18); aplica(base, c_frase, p * fim, dy)
+    p, dy = entra(t, 25.0, 1.6, 30); aplica(base, c_assin, p, dy)
     # abre e fecha no escuro
     luz = min(ease(t / 0.8), ease((DUR - t) / 0.7))
     frame = base.convert("RGB")
