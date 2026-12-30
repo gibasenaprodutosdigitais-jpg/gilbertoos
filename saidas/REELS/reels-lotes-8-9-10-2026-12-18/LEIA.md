@@ -14,7 +14,7 @@ Cast de Coragem, com a Lili. Os brutos estão em `entrada-videos/cortes-editados
 - Redes que ficam de fora:
   - Os reels de Marvel e fé no cinema não vão pro YouTube: 63, 64, 66, 67 e 70.
   - O X está fora porque não tem saldo.
-  - O LinkedIn também está fora.
+  - O LinkedIn ficou fora no começo; em 30/dez entraram 20 deles, 1 por dia útil às 8h de 4 a 29/01 (`linkedin-janeiro.md`).
 - **O 77 está segurado.** Ele conta a história de um cliente que morreu, e já tem bip no nome, nos lugares e nas falas
   sobre a morte, além de borrão na legenda. Só entra na fila com a palavra dele. Os ajustes estão em `g77-ajustes.json`.
 - `plano-agendamento.json` guarda o que já foi agendado em cada dia e o número de cada post na Zernio.
