@@ -19,6 +19,7 @@ agendado. Enquanto tiver post na fila, ela fica em `REELS/`, `VIDEOS/` ou `CARDS
 | `reels-de-teste-direita-e-esquerda-2026-10-31` | os 2 vídeos "direita e esquerda", reel de teste + Shorts | 31/out |
 | `serie-a-base-da-gestao-2026-10-18` | as 8 aulas da série no YouTube | 19 a 26/out |
 | `youtube-shorts-novembro` | 36 Shorts de Provérbios e frase do dia. **O `montar.py` daqui é o modelo** dos Shorts de dezembro | 13 a 30/nov |
+| `natal-2026-familia-g-sena` | vídeo de Natal da Família G Sena (30 s, ilustração que vira foto, orquestra de domínio público). **O `gera.py` daqui é o modelo** dos vídeos de data comemorativa | 24/dez, 16h, nas 5 redes |
 
 Os vídeos ficam fora do GitHub (só no notebook), como sempre.
 

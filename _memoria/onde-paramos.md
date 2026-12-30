@@ -1,6 +1,6 @@
 # Onde paramos
 
-> Estado das frentes abertas. **Atualizado em 21/dez/2026.**
+> Estado das frentes abertas. **Atualizado em 29/dez/2026.**
 >
 > Este arquivo existe para a conversa nova começar sabendo o que já foi
 > decidido, sem o Gilberto repetir nada. **Ler no início de toda sessão**, e
@@ -29,7 +29,7 @@ emocional"** não saiu no **TikTok** em 14/12 (o TikTok ficou 48 h processando e
 Devolver à fila do TikTok num horário livre.
 
 **🔴 Janeiro: faltam a foto e as frases novas** (Provérbios e frase do dia). Sem elas até o fim de dezembro, as duas
-séries param em 1/1 em todas as redes.
+séries param em 1/1 em todas as redes. **Conferido na Zernio em 29/dez: em 1/1 só tem o reel; Provérbios e frase do dia estão vazios. Pedido a ele em 29/dez.**
 
 **18/dez: ele desligou o X na Zernio** (palavra dele, às 21h10). **1/dez: o X (`@gilbertosenaofc`) está PARADO por decisão dele** ("pode retirar por hora, depois volto"). A Zernio pausou a conta de manhã por falta de pagamento; ele pagou às 14h e o resto da fila saiu (Instagram, TikTok, LinkedIn; o YouTube nem parou). Mas o X cobra por post de um **saldo à parte**, que está em US$ 0. Não mexi na fila: os 122 posts com X seguem agendados, a entrada do X fica esperando e falha sozinha depois de 24 h, sem custo e sem afetar as outras redes. **Pra voltar:** ele põe saldo na Zernio (Billing → add funds; ~US$ 2,50/mês no ritmo de 5 por dia) e o X volta dali pra frente sozinho.
 
@@ -132,7 +132,7 @@ não tem conserto aqui: nem o transcritor mais forte entende a fala. Pedir o arq
 importantes, falta empatia e amor, longe do que Jesus ensina; Mateus 22:39). **Falta ele gravar.** Sem cena do filme.
 A frase final ("o seu tempo vale muito, mas a pessoa do seu lado vale mais") é sugestão minha: ele aprova ou troca.
 
-**Duas frentes abertas.** (1) Continuar enfileirando os carrosséis, **1 por dia às 18h a partir de 14/12** (1 a 13/12 agendados em 30/nov, em `saidas/CARROSSEIS/dezembro-1-a-13/`; **não sobrou nenhum pronto**, ver `saidas/CARROSSEIS/_PLANO-DA-FILA.md`)
+**Duas frentes abertas.** (1) Continuar enfileirando os carrosséis, **1 por dia às 18h**: a fila vai até **22/01** (19/12 a 22/01 agendados em 18/dez, feitos a partir do reel do dia, em `saidas/CARROSSEIS/reels-lotes-8-9-10-dez-jan/`); **o próximo a enfileirar é 23/01**
 (grade de 4 posts por dia, decidida em 18/out). (2) O projeto Reestruturando com Êxito, que ele vai
 alimentando aos poucos — ver a seção logo abaixo.
 
@@ -141,7 +141,7 @@ alimentando aos poucos — ver a seção logo abaixo.
 assinada está na Downloads. Em `juridico/exito/` (só no notebook, fora do GitHub: decisão dele em 27/out) estão o estatuto e as duas cartas (a de afastamento temporário, art. 23, não
 foi usada). ⚠ Se a saída se confirmar, o Reestruturando com Êxito (proposta a uma diretoria do Instituto) cai junto.
 
-**Carrosséis: fila fechada até 13/12, 1 por dia às 18h** (4 a 14/11 entraram em 30/out; 17 a 30/11 em 12/nov; 1 a 13/12 em 30/nov) (eram 20h; ele mudou em 21/out para o carrossel fechar o dia). Próximo: **14/12** (o do marketplace, que não saiu em 11/11, foi pra 15/11; o de serviços saiu de 12/11 pra 16/11 pra trocar a CBS antiga de 9,24% pelos 11,3% do TCU). **A série dos 5 Gs está completa:** saíram 22, 25 e 26/10, a 4 Tributária em 1/11 e a 5 Fornecedores em 2/11
+**Carrosséis: fila fechada até 22/01, 1 por dia às 18h** (4 a 14/11 entraram em 30/out; 17 a 30/11 em 12/nov; 1 a 13/12 em 30/nov; buraco de 14 a 18/12; 19/12 a 22/01 em 18/dez) (eram 20h; ele mudou em 21/out para o carrossel fechar o dia). Próximo: **23/01** (o do marketplace, que não saiu em 11/11, foi pra 15/11; o de serviços saiu de 12/11 pra 16/11 pra trocar a CBS antiga de 9,24% pelos 11,3% do TCU). **A série dos 5 Gs está completa:** saíram 22, 25 e 26/10, a 4 Tributária em 1/11 e a 5 Fornecedores em 2/11
 (conferido na Zernio). Segurados: o Representante Comercial (prazo de setembro);
 o Forjado (anuncia imersão: confirmar); o Rede de Mastermind (critica grupo pago; com ele diretor do Instituto Êxito,
 **decisão dele**). Lista em `saidas/CARROSSEIS/_PLANO-DA-FILA.md`.
@@ -149,7 +149,7 @@ o Forjado (anuncia imersão: confirmar); o Rede de Mastermind (critica grupo pag
 
 **Instagram: 4 posts por dia desde 19/out (5h Provérbios, 9h frase, 12h reel novo, 18h carrossel; o carrossel era às 20h até 21/out), todos os dias:
 a frase do dia passou a sair também no fim de semana (pedido dele, 18/out).** Frase agendada até 31/12
-(as de 8 a 29/11 entraram em 2/nov, com a foto nova de terno; dezembro em 30/nov, frases e foto novas dele). YouTube: 3 reels por dia (10h, 16h, 19h, desde 3/11), coberto até 22/12, mais Provérbios (5h) e frase do dia (9h) em Shorts até 31/12. Tudo em `cronograma-de-postagens.md`.
+(as de 8 a 29/11 entraram em 2/nov, com a foto nova de terno; dezembro em 30/nov, frases e foto novas dele). YouTube: 3 reels por dia (10h, 16h, 19h, desde 3/11) até 22/12; de 23/12 a 22/01, 1 reel por dia às 13h (o mesmo do Instagram); Provérbios (5h) e frase do dia (9h) em Shorts até 31/12. Tudo em `cronograma-de-postagens.md`.
 
 ⚠ **Ler a seção 0 antes de subir qualquer peça.** Em onze carrosséis a
 conferência pegou **sete tipos de erro**, e nenhum deles aparece numa olhada
@@ -251,14 +251,14 @@ Public Sans. Sem azul e dourado.
 
 ## 0. ★ A fila de conteúdo — o trabalho em curso
 
-### ⏳ Os carrosséis: 1 por dia às 18h, fila fechada até 13/12
+### ⏳ Os carrosséis: 1 por dia às 18h, fila fechada até 22/01
 
 ⚠ **31/out: saúde NÃO tem os 30% de profissão regulamentada** (a lista final do art. 127 tem 18 profissões, nenhuma da
 saúde). Os carrosséis de 6, 8 e 10/11 foram corrigidos na Zernio. O dos médicos que saiu em 23/10 tem "ou os 60% de
 saúde, ou os 30%" numa lâmina; a legenda está certa, e lâmina publicada não dá pra trocar. **Conferir isso em toda peça
 de saúde.**
 
-**Próximo a enfileirar: 14/12** (1 a 13/12 agendados em 30/nov). A ordem, os segurados e o ponto de retomada estão em
+**Próximo a enfileirar: 23/01** (19/12 a 22/01 agendados em 18/dez, a partir do reel do dia). A ordem, os segurados e o ponto de retomada estão em
 `saidas/CARROSSEIS/_PLANO-DA-FILA.md` (a grade de 15h e 20h acabou em 18/out).
 
 **O caminho, por carrossel:**
@@ -350,7 +350,7 @@ pra movimentar o canal. O TikTok ficou como estava.
 | **12h** | um reel novo (lotes 8, 9 e 10, alternados) | parado de 14 a 18/12; ✅ de 19/12 a 22/01 agendado (18/dez), também no Facebook |
 | **18h** | carrossel feito a partir do reel do dia | ✅ 1 a 13/12; buraco de 14 a 18/12; ✅ de 19/12 a 22/01 agendado (18/dez), também no Facebook |
 
-**YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele), coberto até 22/12** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13/11 a 31/12** (novembro em `saidas/VIDEOS-JA-PUBLICADOS/youtube-shorts-novembro/`; dezembro em `saidas/CARDS/shorts-proverbios-dezembro/` e `saidas/CARDS/shorts-frase-do-dia-dezembro/`). Os 8 reels antigos que eram só do
+**YouTube: 3 por dia desde 3/11 (10h, 16h, 19h; eram 5 até 2/11, mudou a pedido dele) até 22/12; de 23/12 a 22/01, 1 por dia às 13h (o reel do Instagram)** (lotes 5 e 6 e cortes reestruturados até 30/11; dezembro em `saidas/REELS/dezembro-2026-cortes-reestruturados/`), **mais Provérbios (5h) e frase do dia (9h) em Shorts de 9 s de 13/11 a 31/12** (novembro em `saidas/VIDEOS-JA-PUBLICADOS/youtube-shorts-novembro/`; dezembro em `saidas/CARDS/shorts-proverbios-dezembro/` e `saidas/CARDS/shorts-frase-do-dia-dezembro/`). Os 8 reels antigos que eram só do
 Instagram estão como rascunho na Zernio. Detalhe e IDs em `_memoria/cronograma-de-postagens.md`.
 
 ★ **Para mover post agendado, usar `posts_update`** (a ferramenta curta do
