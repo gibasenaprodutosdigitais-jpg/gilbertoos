@@ -9,9 +9,10 @@ também as fotos de whatsapp"*. Uma foto por dia, nenhuma repete.
 - **`fotos.json`**: de onde veio cada uma e o que foi feito.
 - **`prancha-tratadas.jpg`**: as 31 lado a lado, pra conferir de uma vez.
 
-**De onde vieram:** 22 das fotos dele no WhatsApp (Downloads, lote de 23/08/2026, mais a do palco de 28/09) e 9 do
-ensaio do Bernardo Coelho. As do WhatsApp já têm cenário e cor próprios (escritório, carro, helicóptero, café, palco)
-e só foram clareadas. As 9 do ensaio são todas no mesmo fundo cinza escuro: recortei a figura (`scripts/recorta-fundo.swift`)
+**De onde vieram:** 21 das fotos dele no WhatsApp (Downloads, lote de 23/08/2026, mais a do palco de 28/09), 8 do
+ensaio do Bernardo Coelho e 2 escolhidas por ele em 30/dez na pasta "fotos watss" (Imagens, fev/2024): a da moto BMW
+no dia 4, no lugar do helicóptero, e a dele lendo no sofá no dia 25, no lugar do suéter preto. As do WhatsApp já têm cenário e cor próprios (escritório, carro, helicóptero, café, palco)
+e só foram clareadas, como as duas da pasta "fotos watss". As 8 do ensaio são todas no mesmo fundo cinza escuro: recortei a figura (`scripts/recorta-fundo.swift`)
 e pus cada uma num fundo claro de cor diferente (`compor.py`).
 
 **Ficaram de fora de propósito:** o terno azul de braços cruzados (frase do dia de novembro), a camiseta branca andando
