@@ -52,3 +52,9 @@ camiseta preta, tratada a pedido dele), legendas no formato de dezembro (`legend
 | 31/jan | Legado | `#0D1F1B` / `#F3DFA2` | `6b347a9b1148ceeec6d63f40` |
 
 Conferido na Zernio em 30/dez: os 31 aparecem como agendados, cada um com as 3 redes, sem repetição.
+
+## Abertura da série (banner)
+
+O banner "Série 31 DIAS de Provérbios" (arte que ele mandou pelo WhatsApp em 29/dez) entra só no Instagram em
+**1/01 às 4h45** (07:45 UTC), quinze minutos antes do primeiro Provérbios, pra abrir a série. Ok dele em 30/dez ("sim").
+Arte e legenda em `abertura-janeiro/`. ID `6b3504ed5af1ac85cd07c4e2`.
