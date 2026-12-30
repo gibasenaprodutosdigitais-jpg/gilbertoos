@@ -20,6 +20,8 @@ Precisa de `NODE_PATH` apontando pra `scripts/node_modules`.
 
 **Desde 3/dez/2026: a foto troca toda semana** (pedido dele). Fotos claras, de preferência sorrindo, tratadas com menos brilho (`brightness(.84) contrast(1.06) saturate(.92)`), assentadas por `assets/assentar-fotos-semanais.js` (`node assets/assentar-fotos-semanais.js foto-dez-sem2 ...`: lê `<nome>-original.jpg`, grava `<nome>.jpg`). Cada dia aponta a foto no campo `foto` do JSON do mês. Dezembro: ver a tabela em `agendados-2026-12.md`. Fonte boa: o ensaio do Bernardo Coelho em `~/Pictures/gilbertosena-photo-download-1of1/fotos/`. Não repetir foto de mês anterior.
 
+**Janeiro de 2027: uma foto diferente por dia**, com cor própria por dia (`frases-janeiro.json`, `card-janeiro.html`, `render-janeiro.js`; fotos em `fotos-janeiro/`). Agendado em 30/dez: ver `agendados-2027-01.md`.
+
 Histórico:
 
 **Desde 8/nov/2026: a foto de terno azul, de braços cruzados** (pedido dele em 2/nov, também no card de 30/11).

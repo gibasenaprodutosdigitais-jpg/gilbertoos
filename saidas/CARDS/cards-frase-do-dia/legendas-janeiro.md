@@ -1,6 +1,6 @@
 # Frase do dia de janeiro de 2027: legendas para revisar
 
-Cards em `jpg-janeiro/` (prancha em `prancha-janeiro.jpg`). Ainda não agendado.
+Cards em `jpg-janeiro/` (prancha em `prancha-janeiro.jpg`). Agendado em 30/dez: ver `agendados-2027-01.md`.
 
 ## 01/01, sexta: O começo
 

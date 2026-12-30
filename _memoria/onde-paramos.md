@@ -31,8 +31,10 @@ Devolver à fila do TikTok num horário livre.
 **30/dez: Provérbios de janeiro AGENDADO, de 1 a 31/01, como Reel de 9 s com música** (pedido e ok dele): um post por dia
 nas 3 redes, Instagram e YouTube 5h, TikTok 6h; capa própria por dia, com o tema grande e uma cor só daquele dia; música
 original feita aqui (5 trilhas de piano). Frases e foto novas dele (louvor, olhos fechados). IDs em
-`saidas/CARDS/cards-frases-proverbios-31/agendados-2027-01.md`. **🔴 Falta a frase do dia de janeiro** (frases e
-fotos); sem elas a série das 9h para em 1/1 em todas as redes.
+`saidas/CARDS/cards-frases-proverbios-31/agendados-2027-01.md`. **30/dez: frase do dia de janeiro também AGENDADA**,
+de 1 a 31/01 às 9h: card no Instagram e Short de 9 s no YouTube e TikTok (ok dele: "Aprovado pode agendar"). Frases dele,
+uma foto diferente por dia e cor própria por dia. IDs em `saidas/CARDS/cards-frase-do-dia/agendados-2027-01.md`.
+**Fevereiro:** pedir frases e fotos novas (Provérbios e frase do dia) até o fim de janeiro.
 
 **18/dez: ele desligou o X na Zernio** (palavra dele, às 21h10). **1/dez: o X (`@gilbertosenaofc`) está PARADO por decisão dele** ("pode retirar por hora, depois volto"). A Zernio pausou a conta de manhã por falta de pagamento; ele pagou às 14h e o resto da fila saiu (Instagram, TikTok, LinkedIn; o YouTube nem parou). Mas o X cobra por post de um **saldo à parte**, que está em US$ 0. Não mexi na fila: os 122 posts com X seguem agendados, a entrada do X fica esperando e falha sozinha depois de 24 h, sem custo e sem afetar as outras redes. **Pra voltar:** ele põe saldo na Zernio (Billing → add funds; ~US$ 2,50/mês no ritmo de 5 por dia) e o X volta dali pra frente sozinho.
 
@@ -349,7 +351,7 @@ pra movimentar o canal. O TikTok ficou como estava.
 | Hora (Brasília) | O quê | Situação |
 |---|---|---|
 | **5h** | Provérbios | ✅ janeiro agendado de 1 a 31/01 (30/dez), agora em Reel de 9 s com música e capa do dia |
-| **9h** | frase do dia (**todo dia**, desde 18/out) | ✅ dezembro agendado de 1 a 31/12 (30/nov), frases e foto novas dele |
+| **9h** | frase do dia (**todo dia**, desde 18/out) | ✅ janeiro agendado de 1 a 31/01 (30/dez), uma foto por dia |
 | **12h** | um reel novo (lotes 8, 9 e 10, alternados) | parado de 14 a 18/12; ✅ de 19/12 a 22/01 agendado (18/dez), também no Facebook |
 | **18h** | carrossel feito a partir do reel do dia | ✅ 1 a 13/12; buraco de 14 a 18/12; ✅ de 19/12 a 22/01 agendado (18/dez), também no Facebook |
 

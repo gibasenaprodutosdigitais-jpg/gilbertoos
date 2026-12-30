@@ -108,3 +108,38 @@ pro **30/11**, porque em 31/10 ela repetiria a ideia do Provérbios do mesmo dia
 - 29/12: Grandes empresas também começaram com decisões pequenas. Nunca subestime o poder de uma primeira atitude.
 - 30/12: Não faça apenas uma lista de desejos para o próximo ano. Faça um plano de negócios, estabeleça metas e comece a executar.
 - 31/12: Que o próximo ano não seja apenas mais um capítulo da sua história, mas o início da sua transformação: menos desculpas, mais atitude, mais conhecimento e coragem para empreender!
+
+
+## Janeiro de 2027 (frases dele, agendadas em 30/dez)
+
+- 01/01: Um novo ano não transforma uma empresa. O que transforma uma empresa é a disposição do empresário de fazer diferente aquilo que já não funciona.
+- 02/01: Enquanto alguns enxergam dificuldades, o empreendedor procura entender o que o mercado está precisando e ainda ninguém conseguiu entregar.
+- 03/01: Grandes negócios não são construídos por quem sabe tudo, mas por quem consegue reunir talentos, transformar conhecimento em soluções e fazer acontecer.
+- 04/01: Empreender é aceitar que nem sempre haverá segurança no caminho, mas nunca permitir que o medo seja maior que sua capacidade de realizar.
+- 05/01: Enquanto as vendas sobem, quase ninguém olha para o processo improvisado e para a margem que encolheu. A operação precisa aguentar o dia em que as vendas pararem de subir.
+- 06/01: Quem faz tudo exatamente como sempre fez corre o risco de se tornar irrelevante em um mercado que nunca para de mudar.
+- 07/01: O empresário precisa conhecer seus números, mas também precisa reconhecer suas limitações. Saber onde precisa melhorar é uma vantagem competitiva.
+- 08/01: Uma empresa não pode depender da memória do dono para funcionar. Processos bem definidos transformam conhecimento em capacidade de execução.
+- 09/01: Seu cliente não compra apenas um produto ou serviço. Ele compra a experiência, a confiança e a solução que encontra na sua empresa.
+- 10/01: Vender muito e ganhar pouco pode ser apenas uma maneira mais trabalhosa de perder dinheiro. Aprenda a colocar preço no valor que entrega.
+- 11/01: A tecnologia não veio apenas para acelerar tarefas. Veio para permitir que empresas pequenas alcancem resultados que antes exigiam grandes estruturas.
+- 12/01: O que não é acompanhado pode passar despercebido até se transformar em um problema caro. Os indicadores precisam fazer parte da rotina empresarial.
+- 13/01: A cultura de uma empresa não está escrita na parede. Ela aparece na maneira como as pessoas trabalham quando o proprietário não está presente.
+- 14/01: Se sua equipe precisa da sua autorização para cada pequeno movimento, você não está liderando pessoas, está limitando o potencial delas.
+- 15/01: Vender não é convencer alguém a comprar. É compreender uma necessidade e apresentar uma solução pela qual o cliente reconheça valor.
+- 16/01: Contratar pessoas para preencher vagas é fácil. O verdadeiro desafio é formar um time que tenha capacidade de entregar aquilo que a empresa promete.
+- 17/01: Não perca toda sua energia tentando descobrir o que seu concorrente está fazendo. Invista em descobrir o que você pode fazer melhor.
+- 18/01: Uma venda termina no caixa, mas a experiência do cliente continua na memória. É ela que influencia a próxima compra.
+- 19/01: Se o mercado não consegue entender por que deveria escolher sua empresa, talvez o problema não esteja no preço, mas no seu posicionamento.
+- 20/01: Uma parceria empresarial precisa gerar mais do que boas conversas. Precisa produzir resultados, complementar competências e criar valor para os envolvidos.
+- 21/01: Negociar bem não significa conseguir tudo o que deseja. Significa construir acordos em que as partes enxerguem motivos para continuar juntas.
+- 22/01: Cada projeto novo que você aceita sai da mesma agenda, do mesmo caixa e da mesma equipe. Quando a grande oportunidade chegar, o que vai sobrar para ela?
+- 23/01: O mercado não tem obrigação de se adaptar à sua empresa. É sua empresa que precisa compreender as mudanças no comportamento de quem compra.
+- 24/01: Antes de multiplicar suas unidades, descubra se aquilo que funciona hoje consegue funcionar sem depender das mesmas pessoas e das mesmas condições.
+- 25/01: Dinheiro que entra não é dinheiro disponível. Uma empresa madura sabe diferenciar receita, custo, margem, caixa e resultado.
+- 26/01: Existem momentos em que o melhor movimento empresarial não é avançar, mas reorganizar a operação para voltar ainda mais competitivo.
+- 27/01: Autoridade empresarial não nasce de títulos ou discursos. Ela é construída pela capacidade de resolver problemas reais e entregar resultados consistentes.
+- 28/01: Crescer para novos mercados exige mais do que ambição. Exige compreender culturas, comportamentos, concorrentes e oportunidades diferentes.
+- 29/01: O verdadeiro sinal de evolução de um empresário é quando a empresa deixa de consumir toda a sua vida e passa a fazer parte de um projeto maior.
+- 30/01: Sucesso empresarial não deveria ser medido apenas pelo tamanho da sede ou pelo volume de vendas, mas pela qualidade do negócio que existe por trás desses números.
+- 31/01: Abrir empresa é só o começo. O trabalho de uma vida é deixar caixa, cultura e gente preparada para tocá-la daqui a vinte anos, ainda crescendo.
