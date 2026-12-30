@@ -1,0 +1,312 @@
+[
+ {
+  "dia": "2027-01-01",
+  "rotulo": "Sexta",
+  "tema": "O começo",
+  "frase": "Um novo ano não transforma uma empresa. O que transforma uma empresa é a disposição do empresário de fazer diferente aquilo que já não funciona.",
+  "data": "2027-01-01",
+  "chars": 144,
+  "foto": "fotos-janeiro/tratadas/dia-01.jpg",
+  "como_e_a_foto": "terno azul-marinho, carro esportivo, cidade ao fundo"
+ },
+ {
+  "dia": "2027-01-02",
+  "rotulo": "Sábado",
+  "tema": "Visão",
+  "frase": "Enquanto alguns enxergam dificuldades, o empreendedor procura entender o que o mercado está precisando e ainda ninguém conseguiu entregar.",
+  "data": "2027-01-02",
+  "chars": 138,
+  "foto": "fotos-janeiro/tratadas/dia-02.jpg",
+  "como_e_a_foto": "escritório com janela pra cidade, lendo relatório"
+ },
+ {
+  "dia": "2027-01-03",
+  "rotulo": "Domingo",
+  "tema": "Atitude",
+  "frase": "Ter uma grande ideia não faz de ninguém um empresário. É a capacidade de transformar ideias em realidade que constrói negócios.",
+  "data": "2027-01-03",
+  "chars": 127,
+  "foto": "fotos-janeiro/tratadas/dia-03.jpg",
+  "como_e_a_foto": "apresentando gráfico na tela, apontando"
+ },
+ {
+  "dia": "2027-01-04",
+  "rotulo": "Segunda",
+  "tema": "Coragem",
+  "frase": "Empreender é aceitar que nem sempre haverá segurança no caminho, mas nunca permitir que o medo seja maior que sua capacidade de realizar.",
+  "data": "2027-01-04",
+  "chars": 137,
+  "foto": "fotos-janeiro/tratadas/dia-04.jpg",
+  "como_e_a_foto": "sentado no chão ao lado do helicóptero"
+ },
+ {
+  "dia": "2027-01-05",
+  "rotulo": "Terça",
+  "tema": "Mentalidade",
+  "frase": "Não pense apenas em quanto sua empresa pode faturar. Pense em quanto valor ela pode gerar para o mercado.",
+  "data": "2027-01-05",
+  "chars": 105,
+  "foto": "fotos-janeiro/tratadas/dia-05.jpg",
+  "como_e_a_foto": "blazer cinza, mãos sob o queixo, olhar firme"
+ },
+ {
+  "dia": "2027-01-06",
+  "rotulo": "Quarta",
+  "tema": "Inovação",
+  "frase": "Quem faz tudo exatamente como sempre fez corre o risco de se tornar irrelevante em um mercado que nunca para de mudar.",
+  "data": "2027-01-06",
+  "chars": 118,
+  "foto": "fotos-janeiro/tratadas/dia-06.jpg",
+  "como_e_a_foto": "camisa branca, notebook num café ao ar livre"
+ },
+ {
+  "dia": "2027-01-07",
+  "rotulo": "Quinta",
+  "tema": "Autoconhecimento",
+  "frase": "O empresário precisa conhecer seus números, mas também precisa reconhecer suas limitações. Saber onde precisa melhorar é uma vantagem competitiva.",
+  "data": "2027-01-07",
+  "chars": 146,
+  "foto": "fotos-janeiro/tratadas/dia-07.jpg",
+  "como_e_a_foto": "preto e branco, óculos, mãos juntas, pensativo"
+ },
+ {
+  "dia": "2027-01-08",
+  "rotulo": "Sexta",
+  "tema": "Gestão",
+  "frase": "Uma empresa não pode depender da memória do dono para funcionar. Processos bem definidos transformam conhecimento em capacidade de execução.",
+  "data": "2027-01-08",
+  "chars": 140,
+  "foto": "fotos-janeiro/tratadas/dia-08.jpg",
+  "como_e_a_foto": "camisa branca, mesa de escritório com abajur"
+ },
+ {
+  "dia": "2027-01-09",
+  "rotulo": "Sábado",
+  "tema": "Clientes",
+  "frase": "Seu cliente não compra apenas um produto ou serviço. Ele compra a experiência, a confiança e a solução que encontra na sua empresa.",
+  "data": "2027-01-09",
+  "chars": 131,
+  "foto": "fotos-janeiro/tratadas/dia-09.jpg",
+  "como_e_a_foto": "camisa branca, sorriso aberto"
+ },
+ {
+  "dia": "2027-01-10",
+  "rotulo": "Domingo",
+  "tema": "Precificação",
+  "frase": "Vender muito e ganhar pouco pode ser apenas uma maneira mais trabalhosa de perder dinheiro. Aprenda a colocar preço no valor que entrega.",
+  "data": "2027-01-10",
+  "chars": 137,
+  "foto": "fotos-janeiro/tratadas/dia-10.jpg",
+  "como_e_a_foto": "terno cinza, notebook, mesa de mármore"
+ },
+ {
+  "dia": "2027-01-11",
+  "rotulo": "Segunda",
+  "tema": "Tecnologia",
+  "frase": "A tecnologia não veio apenas para acelerar tarefas. Veio para permitir que empresas pequenas alcancem resultados que antes exigiam grandes estruturas.",
+  "data": "2027-01-11",
+  "chars": 150,
+  "foto": "fotos-janeiro/tratadas/dia-11.jpg",
+  "como_e_a_foto": "banco de trás do carro, celular na mão"
+ },
+ {
+  "dia": "2027-01-12",
+  "rotulo": "Terça",
+  "tema": "Indicadores",
+  "frase": "O que não é acompanhado pode passar despercebido até se transformar em um problema caro. Os indicadores precisam fazer parte da rotina empresarial.",
+  "data": "2027-01-12",
+  "chars": 147,
+  "foto": "fotos-janeiro/tratadas/dia-12.jpg",
+  "como_e_a_foto": "blazer creme, óculos, mão no queixo"
+ },
+ {
+  "dia": "2027-01-13",
+  "rotulo": "Quarta",
+  "tema": "Cultura empresarial",
+  "frase": "A cultura de uma empresa não está escrita na parede. Ela aparece na maneira como as pessoas trabalham quando o proprietário não está presente.",
+  "data": "2027-01-13",
+  "chars": 142,
+  "foto": "fotos-janeiro/tratadas/dia-13.jpg",
+  "como_e_a_foto": "roupa preta, café com escada de madeira"
+ },
+ {
+  "dia": "2027-01-14",
+  "rotulo": "Quinta",
+  "tema": "Delegação",
+  "frase": "Se todas as decisões precisam passar pela sua mesa, talvez você tenha construído um emprego de luxo, e não uma empresa independente.",
+  "data": "2027-01-14",
+  "chars": 132,
+  "foto": "fotos-janeiro/tratadas/dia-14.jpg",
+  "como_e_a_foto": "terno cinza claro, xícara de café, Coffee & Brunch"
+ },
+ {
+  "dia": "2027-01-15",
+  "rotulo": "Sexta",
+  "tema": "Vendas",
+  "frase": "Vender não é convencer alguém a comprar. É compreender uma necessidade e apresentar uma solução pela qual o cliente reconheça valor.",
+  "data": "2027-01-15",
+  "chars": 132,
+  "foto": "fotos-janeiro/tratadas/dia-15.jpg",
+  "como_e_a_foto": "camisa branca, rindo, bem de perto"
+ },
+ {
+  "dia": "2027-01-16",
+  "rotulo": "Sábado",
+  "tema": "Equipe",
+  "frase": "Contratar pessoas para preencher vagas é fácil. O verdadeiro desafio é formar um time que tenha capacidade de entregar aquilo que a empresa promete.",
+  "data": "2027-01-16",
+  "chars": 148,
+  "foto": "fotos-janeiro/tratadas/dia-16.jpg",
+  "como_e_a_foto": "no palco, palestra O Diagnóstico"
+ },
+ {
+  "dia": "2027-01-17",
+  "rotulo": "Domingo",
+  "tema": "Concorrência",
+  "frase": "Não perca toda sua energia tentando descobrir o que seu concorrente está fazendo. Invista em descobrir o que você pode fazer melhor.",
+  "data": "2027-01-17",
+  "chars": 132,
+  "foto": "fotos-janeiro/tratadas/dia-17.jpg",
+  "como_e_a_foto": "terno vinho, carro vermelho, fundo vermelho"
+ },
+ {
+  "dia": "2027-01-18",
+  "rotulo": "Segunda",
+  "tema": "Experiência",
+  "frase": "Uma venda termina no caixa, mas a experiência do cliente continua na memória. É ela que influencia a próxima compra.",
+  "data": "2027-01-18",
+  "chars": 116,
+  "foto": "fotos-janeiro/tratadas/dia-18.jpg",
+  "como_e_a_foto": "camisa branca, café, parede de tijolo"
+ },
+ {
+  "dia": "2027-01-19",
+  "rotulo": "Terça",
+  "tema": "Posicionamento",
+  "frase": "Se o mercado não consegue entender por que deveria escolher sua empresa, talvez o problema não esteja no preço, mas no seu posicionamento.",
+  "data": "2027-01-19",
+  "chars": 138,
+  "foto": "fotos-janeiro/tratadas/dia-19.jpg",
+  "como_e_a_foto": "camisa preta, fundo azul"
+ },
+ {
+  "dia": "2027-01-20",
+  "rotulo": "Quarta",
+  "tema": "Parcerias",
+  "frase": "Uma parceria empresarial precisa gerar mais do que boas conversas. Precisa produzir resultados, complementar competências e criar valor para os envolvidos.",
+  "data": "2027-01-20",
+  "chars": 155,
+  "foto": "fotos-janeiro/tratadas/dia-20.jpg",
+  "como_e_a_foto": "camisa branca, de pé, mãos juntas, sorrindo"
+ },
+ {
+  "dia": "2027-01-21",
+  "rotulo": "Quinta",
+  "tema": "Negociação",
+  "frase": "Negociar bem não significa conseguir tudo o que deseja. Significa construir acordos em que as partes enxerguem motivos para continuar juntas.",
+  "data": "2027-01-21",
+  "chars": 141,
+  "foto": "fotos-janeiro/tratadas/dia-21.jpg",
+  "como_e_a_foto": "blazer verde, mesa de reunião"
+ },
+ {
+  "dia": "2027-01-22",
+  "rotulo": "Sexta",
+  "tema": "Produtividade",
+  "frase": "Estar ocupado o dia inteiro não significa estar produzindo resultados. O empresário precisa aprender a separar movimento de produtividade.",
+  "data": "2027-01-22",
+  "chars": 138,
+  "foto": "fotos-janeiro/tratadas/dia-22.jpg",
+  "como_e_a_foto": "blazer azul e camiseta cinza, olhando o relógio"
+ },
+ {
+  "dia": "2027-01-23",
+  "rotulo": "Sábado",
+  "tema": "Mercado",
+  "frase": "O mercado não tem obrigação de se adaptar à sua empresa. É sua empresa que precisa compreender as mudanças no comportamento de quem compra.",
+  "data": "2027-01-23",
+  "chars": 139,
+  "foto": "fotos-janeiro/tratadas/dia-23.jpg",
+  "como_e_a_foto": "saindo do helicóptero"
+ },
+ {
+  "dia": "2027-01-24",
+  "rotulo": "Domingo",
+  "tema": "Escala",
+  "frase": "Antes de multiplicar suas unidades, descubra se aquilo que funciona hoje consegue funcionar sem depender das mesmas pessoas e das mesmas condições.",
+  "data": "2027-01-24",
+  "chars": 147,
+  "foto": "fotos-janeiro/tratadas/dia-24.jpg",
+  "como_e_a_foto": "blazer cinza, mãos no queixo, rindo"
+ },
+ {
+  "dia": "2027-01-25",
+  "rotulo": "Segunda",
+  "tema": "Inteligência financeira",
+  "frase": "Dinheiro que entra não é dinheiro disponível. Uma empresa madura sabe diferenciar receita, custo, margem, caixa e resultado.",
+  "data": "2027-01-25",
+  "chars": 124,
+  "foto": "fotos-janeiro/tratadas/dia-25.jpg",
+  "como_e_a_foto": "suéter preto, sorriso leve"
+ },
+ {
+  "dia": "2027-01-26",
+  "rotulo": "Terça",
+  "tema": "Resiliência",
+  "frase": "Existem momentos em que o melhor movimento empresarial não é avançar, mas reorganizar a operação para voltar ainda mais competitivo.",
+  "data": "2027-01-26",
+  "chars": 132,
+  "foto": "fotos-janeiro/tratadas/dia-26.jpg",
+  "como_e_a_foto": "janela de madeira, xícara de café"
+ },
+ {
+  "dia": "2027-01-27",
+  "rotulo": "Quarta",
+  "tema": "Autoridade",
+  "frase": "Autoridade empresarial não nasce de títulos ou discursos. Ela é construída pela capacidade de resolver problemas reais e entregar resultados consistentes.",
+  "data": "2027-01-27",
+  "chars": 154,
+  "foto": "fotos-janeiro/tratadas/dia-27.jpg",
+  "como_e_a_foto": "camisa preta, sorriso leve, olhar firme"
+ },
+ {
+  "dia": "2027-01-28",
+  "rotulo": "Quinta",
+  "tema": "Expansão",
+  "frase": "Crescer para novos mercados exige mais do que ambição. Exige compreender culturas, comportamentos, concorrentes e oportunidades diferentes.",
+  "data": "2027-01-28",
+  "chars": 139,
+  "foto": "fotos-janeiro/tratadas/dia-28.jpg",
+  "como_e_a_foto": "dirigindo, teto solar aberto"
+ },
+ {
+  "dia": "2027-01-29",
+  "rotulo": "Sexta",
+  "tema": "Liberdade empresarial",
+  "frase": "O verdadeiro sinal de evolução de um empresário é quando a empresa deixa de consumir toda a sua vida e passa a fazer parte de um projeto maior.",
+  "data": "2027-01-29",
+  "chars": 143,
+  "foto": "fotos-janeiro/tratadas/dia-29.jpg",
+  "como_e_a_foto": "suéter preto, mão no queixo, rindo"
+ },
+ {
+  "dia": "2027-01-30",
+  "rotulo": "Sábado",
+  "tema": "Sucesso",
+  "frase": "Sucesso empresarial não deveria ser medido apenas pelo tamanho da sede ou pelo volume de vendas, mas pela qualidade do negócio que existe por trás desses números.",
+  "data": "2027-01-30",
+  "chars": 162,
+  "foto": "fotos-janeiro/tratadas/dia-30.jpg",
+  "como_e_a_foto": "camisa branca aberta, encostado, luz lateral"
+ },
+ {
+  "dia": "2027-01-31",
+  "rotulo": "Domingo",
+  "tema": "Legado",
+  "frase": "Construa uma empresa que tenha valor mesmo quando seu nome não estiver na sala. Esse é o momento em que o empreendedor começa a construir um verdadeiro legado.",
+  "data": "2027-01-31",
+  "chars": 159,
+  "foto": "fotos-janeiro/tratadas/dia-31.jpg",
+  "como_e_a_foto": "camisa branca, sentado, mãos juntas, rindo"
+ }
+]
