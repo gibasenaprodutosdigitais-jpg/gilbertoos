@@ -42,12 +42,13 @@
  {
   "dia": "2027-01-05",
   "rotulo": "Terça",
-  "tema": "Mentalidade",
-  "frase": "Não pense apenas em quanto sua empresa pode faturar. Pense em quanto valor ela pode gerar para o mercado.",
+  "tema": "Inteligência empresarial",
+  "frase": "Enquanto as vendas sobem, quase ninguém olha para o processo improvisado e para a margem que encolheu. A operação precisa aguentar o dia em que as vendas pararem de subir.",
   "data": "2027-01-05",
-  "chars": 105,
+  "chars": 171,
   "foto": "fotos-janeiro/tratadas/dia-05.jpg",
-  "como_e_a_foto": "blazer cinza, mãos sob o queixo, olhar firme"
+  "como_e_a_foto": "blazer cinza, mãos sob o queixo, olhar firme",
+  "nota": "ideia dele, palavras ajustadas por mim a pedido dele em 30/dez (\"pode ajustar com a mesma ideia\") pra não repetir frase que já saiu"
  },
  {
   "dia": "2027-01-06",
@@ -212,12 +213,13 @@
  {
   "dia": "2027-01-22",
   "rotulo": "Sexta",
-  "tema": "Produtividade",
-  "frase": "Estar ocupado o dia inteiro não significa estar produzindo resultados. O empresário precisa aprender a separar movimento de produtividade.",
+  "tema": "Foco empresarial",
+  "frase": "Cada projeto novo que você aceita sai da mesma agenda, do mesmo caixa e da mesma equipe. Quando a grande oportunidade chegar, o que vai sobrar para ela?",
   "data": "2027-01-22",
-  "chars": 138,
+  "chars": 152,
   "foto": "fotos-janeiro/tratadas/dia-22.jpg",
-  "como_e_a_foto": "blazer azul e camiseta cinza, olhando o relógio"
+  "como_e_a_foto": "blazer azul e camiseta cinza, olhando o relógio",
+  "nota": "ideia dele, palavras ajustadas por mim a pedido dele em 30/dez (\"pode ajustar com a mesma ideia\") pra não repetir frase que já saiu"
  },
  {
   "dia": "2027-01-23",
@@ -302,11 +304,12 @@
  {
   "dia": "2027-01-31",
   "rotulo": "Domingo",
-  "tema": "Legado",
-  "frase": "Construa uma empresa que tenha valor mesmo quando seu nome não estiver na sala. Esse é o momento em que o empreendedor começa a construir um verdadeiro legado.",
+  "tema": "Construção de valor",
+  "frase": "Abrir empresa é só o começo. O trabalho de uma vida é deixar caixa, cultura e gente preparada para tocá-la daqui a vinte anos, ainda crescendo.",
   "data": "2027-01-31",
-  "chars": 159,
+  "chars": 143,
   "foto": "fotos-janeiro/tratadas/dia-31.jpg",
-  "como_e_a_foto": "camisa branca, sentado, mãos juntas, rindo"
+  "como_e_a_foto": "camisa branca, sentado, mãos juntas, rindo",
+  "nota": "ideia dele, palavras ajustadas por mim a pedido dele em 30/dez (\"pode ajustar com a mesma ideia\") pra não repetir frase que já saiu"
  }
 ]
