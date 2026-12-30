@@ -1,0 +1,38 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Frase do dia, janeiro de 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Janeiro/2027: foto colorida inteira, ele em cima e a frase embaixo, sobre um degradê
+     na cor do dia (--cor). O destaque (--acento) muda todo dia, cada um puxado do cenário da foto. */
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#0a0a0a}
+  .card{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--cor);
+        font-family:Archivo,system-ui,sans-serif;color:#F4EFE6}
+  .foto{position:absolute;inset:0;background-size:cover;background-position:50% var(--foco);
+        filter:contrast(1.04) saturate(1.03)}
+  .veu{position:absolute;inset:0;
+    background:
+      linear-gradient(180deg, color-mix(in srgb,var(--cor) 72%,transparent) 0%, transparent 15%),
+      linear-gradient(0deg, var(--cor) 0%, color-mix(in srgb,var(--cor) 94%,transparent) 26%,
+                      color-mix(in srgb,var(--cor) 60%,transparent) 44%, transparent 60%)}
+  .faixa{position:absolute;left:0;top:0;bottom:0;width:18px;z-index:3;
+    background:linear-gradient(180deg,color-mix(in srgb,var(--acento) 55%,#000) 0%,var(--acento) 40%,
+      color-mix(in srgb,var(--acento) 60%,#fff) 52%,var(--acento) 64%,color-mix(in srgb,var(--acento) 55%,#000) 100%)}
+  .topo{position:absolute;left:92px;right:92px;top:74px;z-index:4;display:flex;align-items:center;justify-content:space-between}
+  .dia{font-size:17px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--acento);
+       text-shadow:0 1px 14px rgba(0,0,0,.7)}
+  .arroba{font-size:20px;font-weight:700;color:#F4EFE6;opacity:.85;text-shadow:0 1px 14px rgba(0,0,0,.7)}
+  .bloco{position:absolute;left:92px;right:92px;bottom:150px;z-index:4;display:flex;flex-direction:column;gap:22px}
+  .tema{font-size:18px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--acento)}
+  .regua{width:98px;height:3px;background:var(--acento)}
+  .frase{font-family:Fraunces,serif;font-weight:700;font-size:64px;line-height:1.12;letter-spacing:-.02em;
+         text-wrap:balance;text-shadow:0 2px 30px color-mix(in srgb,var(--cor) 80%,transparent)}
+  .frase.longa{font-size:58px;line-height:1.13}
+  .frase.muito-longa{font-size:52px;line-height:1.15}
+  .frase.enorme{font-size:47px;line-height:1.17}
+  .logo{position:absolute;left:92px;bottom:52px;z-index:4;height:60px;width:auto;filter:drop-shadow(0 2px 12px rgba(0,0,0,.8))}
+</style>
+<div id="palco"></div>
