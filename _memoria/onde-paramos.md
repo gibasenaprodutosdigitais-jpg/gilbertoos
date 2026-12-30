@@ -28,8 +28,11 @@ pode ser reenviado num dia que ele escolher. (2) O vídeo **"Há uns meses entre
 emocional"** não saiu no **TikTok** em 14/12 (o TikTok ficou 48 h processando e desistiu); nas outras redes saiu.
 Devolver à fila do TikTok num horário livre.
 
-**🔴 Janeiro: faltam a foto e as frases novas** (Provérbios e frase do dia). Sem elas até o fim de dezembro, as duas
-séries param em 1/1 em todas as redes. **Conferido na Zernio em 29/dez: em 1/1 só tem o reel; Provérbios e frase do dia estão vazios. Pedido a ele em 29/dez.**
+**30/dez: Provérbios de janeiro AGENDADO, de 1 a 31/01, como Reel de 9 s com música** (pedido e ok dele): um post por dia
+nas 3 redes, Instagram e YouTube 5h, TikTok 6h; capa própria por dia, com o tema grande e uma cor só daquele dia; música
+original feita aqui (5 trilhas de piano). Frases e foto novas dele (louvor, olhos fechados). IDs em
+`saidas/CARDS/cards-frases-proverbios-31/agendados-2027-01.md`. **🔴 Falta a frase do dia de janeiro** (frases e
+fotos); sem elas a série das 9h para em 1/1 em todas as redes.
 
 **18/dez: ele desligou o X na Zernio** (palavra dele, às 21h10). **1/dez: o X (`@gilbertosenaofc`) está PARADO por decisão dele** ("pode retirar por hora, depois volto"). A Zernio pausou a conta de manhã por falta de pagamento; ele pagou às 14h e o resto da fila saiu (Instagram, TikTok, LinkedIn; o YouTube nem parou). Mas o X cobra por post de um **saldo à parte**, que está em US$ 0. Não mexi na fila: os 122 posts com X seguem agendados, a entrada do X fica esperando e falha sozinha depois de 24 h, sem custo e sem afetar as outras redes. **Pra voltar:** ele põe saldo na Zernio (Billing → add funds; ~US$ 2,50/mês no ritmo de 5 por dia) e o X volta dali pra frente sozinho.
 
@@ -65,7 +68,7 @@ aceitou 1 pela minha recomendação). Horários em `cronograma-de-postagens.md`.
 Ver `saidas/REELS/dezembro-2026-cortes-reestruturados/LEIA.md`. **Segurados à espera dele:** "O muro" e "Olhar pro
 céu" (falam das eleições) e "O terror do split" (cita 2027 e 1º de janeiro, conferir na fonte). **Os buracos (3/dez):**
 Instagram, carrossel e reel das 12h a partir de 14/12; YouTube e TikTok (vídeos) caem de 3 por dia pra 1 por dia de 23/12 a 22/01 (só o reel do
-Instagram, desde 18/dez); Provérbios e frase do dia em todas as redes a partir de 1/1/2027 (dezembro agendado em 30/nov).
+Instagram, desde 18/dez); frase do dia em todas as redes a partir de 1/1/2027 (Provérbios de janeiro agendado em 30/dez).
 
 **Rascunhos esquecidos:** 4 posts de 11/11 (YouTube 16h e 19h, TikTok 18h, reel de teste AME 6) seguem em rascunho
 na Zernio, sem data, porque os mesmos vídeos já se repetem em outros dias. Registro da pausa em `historico-das-frentes.md`.
@@ -345,7 +348,7 @@ pra movimentar o canal. O TikTok ficou como estava.
 
 | Hora (Brasília) | O quê | Situação |
 |---|---|---|
-| **5h** | Provérbios | ✅ dezembro agendado de 1 a 31/12 (30/nov), frases e foto novas dele |
+| **5h** | Provérbios | ✅ janeiro agendado de 1 a 31/01 (30/dez), agora em Reel de 9 s com música e capa do dia |
 | **9h** | frase do dia (**todo dia**, desde 18/out) | ✅ dezembro agendado de 1 a 31/12 (30/nov), frases e foto novas dele |
 | **12h** | um reel novo (lotes 8, 9 e 10, alternados) | parado de 14 a 18/12; ✅ de 19/12 a 22/01 agendado (18/dez), também no Facebook |
 | **18h** | carrossel feito a partir do reel do dia | ✅ 1 a 13/12; buraco de 14 a 18/12; ✅ de 19/12 a 22/01 agendado (18/dez), também no Facebook |
@@ -366,7 +369,9 @@ o dia N é o capítulo N de Provérbios), a foto de gola alta e as 31 legendas n
 `saidas/CARDS/cards-frases-proverbios-31/agendados-2026-11.md`. O conjunto de outubro ficou em `frases-2026-10.json`
 e `legendas-2026-10.json`. A foto de outubro e a de novembro já não podem voltar.
 - **Dezembro agendado em 30/nov** nas 4 redes, com 31 frases novas dele (cada uma "inspirada em" um versículo) e a
-  foto nova (`fotos-usadas.md`). IDs em `agendados-2026-12.md`. **Janeiro:** pedir foto e frases novas até o fim de dezembro.
+  foto nova (`fotos-usadas.md`). IDs em `agendados-2026-12.md`.
+- **Janeiro agendado em 30/dez** nas 3 redes, **em Reel de 9 s com música** (Instagram e YouTube 5h, TikTok 6h), capa do dia
+  com o tema grande e cor própria. IDs em `agendados-2027-01.md`; vídeos em `saidas/CARDS/shorts-proverbios-janeiro/`.
 
 ### Onde cada coisa pode ir
 

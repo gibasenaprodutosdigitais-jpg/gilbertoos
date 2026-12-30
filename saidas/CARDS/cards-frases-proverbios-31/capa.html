@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Capa do Reels — Provérbios do mês</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Capa do Reels de Provérbios: o tema do dia em destaque. Cada dia tem fundo e acento próprios (capas-cores.json),
+     passados em --fundo e --ouro no elemento .capa; a foto ganha um leve tom do acento.
+     1080x1920. Tudo que importa fica entre y=300 e y=1620, que é o que aparece no perfil (recorte 3:4) e no feed. */
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--fundo:#171210;--tinta:#F2EDE3;--ouro:#D9A94E;--fraco:#9A8F80}
+  body{background:#0a0a0a}
+  .capa{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--fundo);
+        font-family:Archivo,system-ui,sans-serif;color:var(--tinta)}
+  .foto{position:absolute;left:0;right:0;top:640px;bottom:0;background-size:cover;background-position:72% 12%}
+  .foto::before{content:"";position:absolute;inset:0;background:inherit;filter:grayscale(1) contrast(1.1)}
+  .tom{position:absolute;left:0;right:0;top:640px;bottom:0;background:var(--ouro);mix-blend-mode:color;opacity:.30;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%)}
+  .foto::after{content:"";position:absolute;inset:0;background:
+      linear-gradient(180deg,var(--fundo) 0%,color-mix(in srgb,var(--fundo) 55%,transparent) 14%,transparent 34%),
+      linear-gradient(90deg,color-mix(in srgb,var(--fundo) 75%,transparent) 0%,color-mix(in srgb,var(--fundo) 15%,transparent) 45%,transparent 70%),
+      linear-gradient(0deg,var(--fundo) 0%,color-mix(in srgb,var(--fundo) 85%,transparent) 22%,transparent 46%)}
+  .halo{position:absolute;left:-500px;top:-200px;width:1800px;height:1600px;
+        background:radial-gradient(circle at 38% 48%,color-mix(in srgb,var(--ouro) 16%,transparent) 0%,transparent 40%)}
+  .faixa{position:absolute;left:0;top:0;bottom:0;width:22px;
+        background:linear-gradient(180deg,color-mix(in srgb,var(--ouro) 55%,#000) 0%,var(--ouro) 36%,color-mix(in srgb,var(--ouro) 60%,#fff) 52%,var(--ouro) 66%,color-mix(in srgb,var(--ouro) 55%,#000) 100%)}
+  .topo{position:absolute;left:96px;right:96px;top:330px;display:flex;align-items:baseline;gap:40px}
+  .num{font-family:Fraunces,serif;font-size:150px;font-weight:700;line-height:.82;color:var(--ouro);letter-spacing:-.02em}
+  .rotulo{font-size:19px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:color-mix(in srgb,var(--tinta) 62%,var(--fundo));padding-bottom:16px;line-height:1.5}
+  .regua{position:absolute;left:96px;top:540px;width:120px;height:4px;background:var(--ouro)}
+  .tema{position:absolute;left:92px;top:600px;white-space:nowrap;font-family:Fraunces,serif;font-weight:700;
+        line-height:1;letter-spacing:-.025em;color:var(--ouro);text-shadow:0 6px 40px rgba(0,0,0,.55)}
+  .ref{position:absolute;left:96px;font-size:30px;font-weight:600;color:var(--ouro);letter-spacing:.02em}
+  .rodape{position:absolute;left:96px;right:96px;top:1500px;display:flex;align-items:center;justify-content:space-between}
+  .rodape img{height:84px;width:auto;display:block}
+  .arroba{font-size:28px;font-weight:700;color:var(--ouro)}
+</style>
+<div id="palco"></div>

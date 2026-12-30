@@ -42,3 +42,19 @@ no terço de cima.** A arte reserva a metade esquerda pro texto.
 | `card.html` | o desenho |
 | `render.js` | gera os PNG |
 | `instagram/` | os cards prontos, `dia-01.png` a `dia-31.png` |
+
+## Janeiro de 2027: virou Reel com música e capa do dia
+
+A pedido dele, desde janeiro o Provérbios sai como **Reel de 9 s com música** no Instagram, no YouTube e no TikTok
+(um post só por dia nas 3 redes), em vez da imagem parada. O card de `instagram/` continua sendo feito por `render.js`
+e vira o vídeo em `../shorts-proverbios-janeiro/montar.py`, com uma das 5 trilhas originais de `musica.py`.
+
+Cada dia tem **capa própria**, com o tema do dia em letra grande e uma cor só daquele dia:
+
+| | |
+|---|---|
+| `capa.html` | o desenho da capa (1080x1920) |
+| `capas-cores.json` | fundo e destaque de cada dia, com contraste conferido |
+| `capas.js` | gera `capas/dia-NN.jpg` (`node capas.js` ou `node capas.js 14`) |
+
+Os IDs da fila estão em `agendados-2027-01.md`.

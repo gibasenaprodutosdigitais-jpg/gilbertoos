@@ -1,157 +1,188 @@
 [
  {
   "dia": 1,
-  "frase": "O empreendedor sábio não começa perguntando quanto vai ganhar, mas quanto valor será capaz de entregar.",
-  "ref": "Provérbios 16:16"
+  "frase": "Um empreendedor sábio não começa buscando dinheiro, começa buscando conhecimento para não perder dinheiro nas decisões que toma.",
+  "ref": "Provérbios 1",
+  "tema": "Sabedoria"
  },
  {
   "dia": 2,
-  "frase": "Quem coloca a sabedoria à frente do dinheiro constrói negócios que o dinheiro sozinho jamais conseguiria sustentar.",
-  "ref": "Provérbios 3:13-14"
+  "frase": "Nos negócios, nem toda oportunidade é uma porta aberta por Deus. Aprenda a distinguir crescimento de armadilha.",
+  "ref": "Provérbios 2",
+  "tema": "Discernimento"
  },
  {
   "dia": 3,
-  "frase": "A inteligência abre oportunidades, mas é a sabedoria que ensina quais delas merecem ser aproveitadas.",
-  "ref": "Provérbios 14:8"
+  "frase": "Faça sua parte com excelência, mas não coloque sua confiança apenas nos números. Existem caminhos que a sabedoria de Deus enxerga antes dos seus olhos.",
+  "ref": "Provérbios 3",
+  "tema": "Confiança"
  },
  {
   "dia": 4,
-  "frase": "O sucesso empresarial não nasce da pressa de enriquecer, mas da constância de quem trabalha com propósito.",
-  "ref": "Provérbios 13:11"
+  "frase": "Proteja sua visão empresarial. Quem não sabe aonde quer chegar acaba investindo energia em caminhos que não constroem seu futuro.",
+  "ref": "Provérbios 4",
+  "tema": "Direção"
  },
  {
   "dia": 5,
-  "frase": "Enquanto alguns esperam a oportunidade perfeita, o empreendedor disciplinado prepara o terreno para fazê-la acontecer.",
-  "ref": "Provérbios 10:4"
+  "frase": "Nenhum contrato vale a perda dos seus princípios. O lucro que compromete sua integridade pode custar muito mais do que parece.",
+  "ref": "Provérbios 5",
+  "tema": "Integridade"
  },
  {
   "dia": 6,
-  "frase": "Uma empresa cresce na mesma proporção em que seu líder transforma boas intenções em atitudes consistentes.",
-  "ref": "Provérbios 12:24"
+  "frase": "Empreender exige responsabilidade até quando ninguém está olhando. O sucesso começa nas pequenas obrigações que você decide cumprir.",
+  "ref": "Provérbios 6",
+  "tema": "Responsabilidade"
  },
  {
   "dia": 7,
-  "frase": "Não existe prosperidade duradoura para quem deseja colher resultados sem respeitar o tempo do plantio.",
-  "ref": "Provérbios 20:4"
+  "frase": "Um empresário inteligente não se deixa seduzir por propostas extraordinárias sem analisar os riscos escondidos por trás delas.",
+  "ref": "Provérbios 7",
+  "tema": "Prudência"
  },
  {
   "dia": 8,
-  "frase": "Antes de ampliar sua empresa, amplie sua capacidade de administrar aquilo que já conquistou.",
-  "ref": "Provérbios 24:27"
+  "frase": "Conhecimento é um patrimônio que não aparece no balanço da empresa, mas pode determinar o valor de tudo o que você constrói.",
+  "ref": "Provérbios 8",
+  "tema": "Valor"
  },
  {
   "dia": 9,
-  "frase": "O empresário que planeja com prudência transforma desafios previsíveis em decisões controláveis.",
-  "ref": "Provérbios 21:5"
+  "frase": "Cada decisão empresarial alimenta um futuro. Escolha aquilo que fortalece sua empresa, sua família e sua consciência.",
+  "ref": "Provérbios 9",
+  "tema": "Escolhas"
  },
  {
   "dia": 10,
-  "frase": "Crescer sem estratégia é aumentar o tamanho do problema antes de aumentar o tamanho da solução.",
-  "ref": "Provérbios 14:15"
+  "frase": "Riqueza construída sobre fundamentos corretos tem muito mais valor do que resultados conquistados à custa de atalhos.",
+  "ref": "Provérbios 10",
+  "tema": "Prosperidade"
  },
  {
   "dia": 11,
-  "frase": "O empreendedor preparado não depende da sorte para avançar; ele transforma conhecimento em direção.",
-  "ref": "Provérbios 15:22"
+  "frase": "Uma empresa cresce de verdade quando seus resultados não dependem de prejudicar clientes, parceiros ou colaboradores.",
+  "ref": "Provérbios 11",
+  "tema": "Justiça"
  },
  {
   "dia": 12,
-  "frase": "O verdadeiro líder não mede sua grandeza pela quantidade de pessoas que obedecem, mas pela quantidade de pessoas que desenvolve.",
-  "ref": "Provérbios 27:23"
+  "frase": "O empresário que não aceita corrigir seus erros transforma pequenas falhas em grandes prejuízos.",
+  "ref": "Provérbios 12",
+  "tema": "Aprendizado"
  },
  {
   "dia": 13,
-  "frase": "Uma equipe forte começa com um líder que tem coragem de ouvir antes de decidir.",
-  "ref": "Provérbios 18:13"
+  "frase": "Não confunda faturamento com prosperidade. Uma empresa saudável precisa transformar vendas em resultados e resultados em patrimônio.",
+  "ref": "Provérbios 13",
+  "tema": "Objetivos"
  },
  {
   "dia": 14,
-  "frase": "Contratar talentos é importante, mas desenvolver caráter dentro da empresa é o que sustenta uma cultura vencedora.",
-  "ref": "Provérbios 11:3"
+  "frase": "Uma empresa pode ter grandes vendas e ainda estar desmoronando por dentro. Crescimento sem estrutura é uma conta que chega.",
+  "ref": "Provérbios 14",
+  "tema": "Estrutura"
  },
  {
   "dia": 15,
-  "frase": "Um líder prudente não utiliza sua autoridade para diminuir pessoas, mas para multiplicar capacidades.",
-  "ref": "Provérbios 16:12"
+  "frase": "A maneira como você conversa com sua equipe pode abrir caminhos para grandes resultados ou criar problemas que nenhum dinheiro consegue resolver.",
+  "ref": "Provérbios 15",
+  "tema": "Comunicação"
  },
  {
   "dia": 16,
-  "frase": "O faturamento revela o tamanho das vendas; a sabedoria financeira revela a saúde do negócio.",
-  "ref": "Provérbios 27:23-24"
+  "frase": "Uma empresa sem propósito pode até alcançar grandes números, mas uma empresa com propósito constrói algo que permanece além do próprio fundador.",
+  "ref": "Provérbios 16",
+  "tema": "Propósito"
  },
  {
   "dia": 17,
-  "frase": "Quem não aprende a administrar pequenas quantias dificilmente estará preparado para administrar grandes patrimônios.",
-  "ref": "Provérbios 21:20"
+  "frase": "Escolha seus sócios com o mesmo cuidado com que escolhe seus investimentos. Uma sociedade mal construída pode comprometer anos de trabalho.",
+  "ref": "Provérbios 17",
+  "tema": "Relacionamentos"
  },
  {
   "dia": 18,
-  "frase": "A prosperidade verdadeira não está apenas no que entra na empresa, mas também na sabedoria com que cada recurso é utilizado.",
-  "ref": "Provérbios 3:9-10"
+  "frase": "Palavras podem conquistar clientes, aproximar parceiros e abrir mercados. Aprenda a usar sua comunicação como uma ferramenta de crescimento.",
+  "ref": "Provérbios 18",
+  "tema": "Oportunidades"
  },
  {
   "dia": 19,
-  "frase": "O empresário que confunde riqueza com ostentação pode conquistar aparência de sucesso e perder a essência da prosperidade.",
-  "ref": "Provérbios 13:7"
+  "frase": "Nem toda decisão precisa ser tomada imediatamente. No mundo empresarial, a pressa pode transformar uma boa oportunidade em um péssimo negócio.",
+  "ref": "Provérbios 19",
+  "tema": "Paciência"
  },
  {
   "dia": 20,
-  "frase": "Seu maior patrimônio empresarial não está no banco, mas na confiança que seu nome desperta no mercado.",
-  "ref": "Provérbios 22:1"
+  "frase": "Uma negociação verdadeira não precisa de informações escondidas. A transparência protege contratos, fortalece parcerias e evita prejuízos.",
+  "ref": "Provérbios 20",
+  "tema": "Transparência"
  },
  {
   "dia": 21,
-  "frase": "Um contrato pode gerar lucro imediato, mas somente a integridade consegue construir relacionamentos duradouros.",
-  "ref": "Provérbios 11:1"
+  "frase": "Não adianta conquistar o mercado e perder o controle da própria empresa. O verdadeiro empresário sabe que resultado também exige equilíbrio.",
+  "ref": "Provérbios 21",
+  "tema": "Estratégia"
  },
  {
   "dia": 22,
-  "frase": "Não venda seus princípios para conquistar mercados; construa mercados que respeitem seus princípios.",
-  "ref": "Provérbios 10:9"
+  "frase": "Construa ativos que trabalhem por você. O empresário que depende exclusivamente do próprio esforço ainda não conquistou sua liberdade.",
+  "ref": "Provérbios 22",
+  "tema": "Patrimônio"
  },
  {
   "dia": 23,
-  "frase": "A mente empreendedora enxerga possibilidades onde a mente acomodada só consegue identificar obstáculos.",
-  "ref": "Provérbios 14:23"
+  "frase": "Não permita que a busca por riqueza determine quem você se torna. O patrimônio mais importante é aquele que não destrói seus valores.",
+  "ref": "Provérbios 23",
+  "tema": "Ambição"
  },
  {
   "dia": 24,
-  "frase": "Não permita que o sucesso de ontem impeça a evolução que o mercado exige hoje.",
-  "ref": "Provérbios 4:7"
+  "frase": "Uma empresa sólida não nasce apenas de uma boa ideia. Ela precisa de conhecimento, estrutura, pessoas capacitadas e decisões conscientes.",
+  "ref": "Provérbios 24",
+  "tema": "Construção"
  },
  {
   "dia": 25,
-  "frase": "O empreendedor que busca conhecimento diariamente nunca fica limitado ao tamanho das oportunidades que já conhece.",
-  "ref": "Provérbios 18:15"
+  "frase": "Saiba o momento de falar, ouvir e negociar. Muitas oportunidades são perdidas não pela falta de capacidade, mas pelo excesso de vaidade.",
+  "ref": "Provérbios 25",
+  "tema": "Negociação"
  },
  {
   "dia": 26,
-  "frase": "Uma empresa pode ser construída para gerar riqueza, mas um legado precisa ser construído para transformar gerações.",
-  "ref": "Provérbios 13:22"
+  "frase": "Não entregue decisões importantes a quem não entende suas consequências. A competência de quem executa determina a qualidade do resultado.",
+  "ref": "Provérbios 26",
+  "tema": "Competência"
  },
  {
   "dia": 27,
-  "frase": "O tamanho da sua conquista será lembrado, mas o caráter utilizado para alcançá-la será sua verdadeira herança.",
-  "ref": "Provérbios 20:7"
+  "frase": "Um bom parceiro pode ampliar sua visão, fortalecer sua operação e levar sua empresa a lugares que sozinho você não alcançaria.",
+  "ref": "Provérbios 27",
+  "tema": "Alianças"
  },
  {
   "dia": 28,
-  "frase": "Quando o propósito governa os negócios, o lucro deixa de ser o único destino e passa a ser também uma ferramenta de transformação.",
-  "ref": "Provérbios 19:17"
+  "frase": "Tenha coragem para reconhecer falhas, enfrentar problemas e mudar o que não funciona. Proteger o próprio ego pode custar o futuro da empresa.",
+  "ref": "Provérbios 28",
+  "tema": "Coragem"
  },
  {
   "dia": 29,
-  "frase": "O homem que empreende com temor a Deus não coloca sua identidade no patrimônio, mas seus princípios naquilo que constrói.",
-  "ref": "Provérbios 1:7"
+  "frase": "Uma empresa verdadeiramente forte não é aquela que concentra poder, mas aquela que cria oportunidades e trata as pessoas com justiça.",
+  "ref": "Provérbios 29",
+  "tema": "Justiça"
  },
  {
   "dia": 30,
-  "frase": "A grandeza de um empresário não está apenas naquilo que conquista para si, mas na prosperidade que ajuda outros a alcançar.",
-  "ref": "Provérbios 11:25"
+  "frase": "Quanto maior o patrimônio, maior deve ser a consciência de que conhecimento, oportunidades e conquistas também exigem humildade e responsabilidade.",
+  "ref": "Provérbios 30",
+  "tema": "Humildade"
  },
  {
   "dia": 31,
-  "frase": "Faça seus planos com visão de empresário, execute com disciplina de líder e entregue seus caminhos a Deus, pois a verdadeira prosperidade também exige direção espiritual.",
-  "ref": "Provérbios 16:3 e 16:9"
+  "frase": "O maior resultado de um empreendedor não está apenas no tamanho da empresa que construiu, mas no impacto positivo que deixa na vida das pessoas.",
+  "ref": "Provérbios 31",
+  "tema": "Legado"
  }
 ]
